@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.inquire.title">Request a Commission — [Forge Name]</title>
+<meta name="description" data-i18n-attr="content:meta.inquire.desc" content="Send the details of your commission: era, dimensions and intended use.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='13' y='5' width='6' height='13' fill='%23B87333'/%3E%3Cpath d='M5 19h22l-5 8H10z' fill='%23B87333'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">[Forge Name]</span>
+      <span class="brand-sub" data-i18n="common.brandSub">Staphorst Historical Forge</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:common.menu">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" data-i18n-attr="aria-label:common.navLabel">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+        <li><a href="forge.html" data-i18n="nav.forge">The Forge</a></li>
+        <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
+        <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+        <li><a href="inquire.html" aria-current="page" data-i18n="nav.inquire">Inquire</a></li>
+      </ul>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langLabel">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="inquire.eyebrow">Commission</p>
+        <h1 data-i18n="inquire.heading">Custom Commission Inquiry</h1>
+        <p class="lede" data-i18n="inquire.intro">Tell us what you need made. The more precise the era, the dimensions, and the intended use, the faster a firm quote can follow.</p>
+      </div>
+
+      <div class="form-layout">
+
+        <!-- =================== FORM =================== -->
+        <div>
+          <form id="inquiryForm" method="post" action="">
+            <div class="field">
+              <label for="name"><span data-i18n="inquire.form.name">Name</span> <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="email"><span data-i18n="inquire.form.email">Email</span> <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="country"><span data-i18n="inquire.form.country">Country</span> <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="country" name="country" autocomplete="country-name" required>
+            </div>
+
+            <div class="field">
+              <label for="category"><span data-i18n="inquire.form.category">Product Category</span> <span class="req" aria-hidden="true">*</span></label>
+              <select id="category" name="category" required>
+                <option value="" data-i18n="inquire.form.opt.choose">Choose a category…</option>
+                <option value="longbow" data-i18n="inquire.form.opt.bow">Longbow</option>
+                <option value="shield" data-i18n="inquire.form.opt.shield">Shield</option>
+                <option value="spear" data-i18n="inquire.form.opt.spear">Spear</option>
+                <option value="sword" data-i18n="inquire.form.opt.sword">Sword</option>
+                <option value="other" data-i18n="inquire.form.opt.other">Arrows / Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="details"><span data-i18n="inquire.form.details">Project Details &amp; Dimensions</span> <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="details" name="details" required data-i18n-attr="placeholder:inquire.form.details.ph" placeholder="Era, draw weight and draw length, shield diameter, blade length, intended use…"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="refs"><span data-i18n="inquire.form.refs">Reference Links</span> <span class="muted">(<span data-i18n="inquire.form.optional">optional</span>)</span></label>
+              <input type="text" id="refs" name="refs" data-i18n-attr="placeholder:inquire.form.refs.ph" placeholder="Links to museum finds, drawings or photos (optional)">
+            </div>
+
+            <!-- Payment & shipping reminder -->
+            <div class="form-note">
+              <p data-i18n-html="inquire.form.note">Shipping costs are calculated in the final quote. Custom commissions require a <strong>50% upfront deposit</strong> upon quote approval, with the remaining <strong>50% due upon completion</strong> before shipping.</p>
+            </div>
+
+            <label class="checkbox">
+              <input type="checkbox" name="age_confirmed" value="yes" required>
+              <span data-i18n="inquire.form.check1">I confirm that I am 18 years or older, understand that UPS will verify my age at the door, and acknowledge that no refund is issued if age information is falsified.</span>
+            </label>
+
+            <label class="checkbox">
+              <input type="checkbox" name="law_confirmed" value="yes" required>
+              <span data-i18n="inquire.form.check2">I confirm that I am solely responsible for complying with local weapons and import laws in my country.</span>
+            </label>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary" data-i18n="inquire.form.submit">Send Inquiry</button>
+            </div>
+
+            <p class="required-note" data-i18n="inquire.form.required">Fields marked with * are required.</p>
+            <p class="required-note" data-i18n="inquire.form.mailnote">Sending opens your own email program with the inquiry filled in. Nothing is stored on this website.</p>
+          </form>
+
+          <!-- Fallback shown only when the mail client does not open -->
+          <div id="mailFallback" class="form-note" hidden style="margin-top:2rem;">
+            <h3 data-i18n="inquire.form.sent.title">Did your email program not open?</h3>
+            <p data-i18n="inquire.form.sent.text">Copy the text below and send it to the address shown beside this form.</p>
+            <textarea id="mailFallbackText" readonly rows="10" style="margin-top:1rem;"></textarea>
+            <div class="btn-row" style="margin-top:1rem;">
+              <button type="button" class="btn btn-ghost" id="copyInquiry" data-i18n="inquire.form.copy">Copy text</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- =================== ASIDE =================== -->
+        <aside>
+          <div class="aside-block">
+            <h3 data-i18n="inquire.wa.heading">Quick Question or Reference Photo?</h3>
+            <p data-i18n="inquire.wa.text">For a quick check, sketch, or validation before submitting a formal inquiry, you can reach us directly on WhatsApp.</p>
+            <div class="btn-row">
+              <!-- Replace 31600000000 with the real WhatsApp number -->
+              <a class="btn btn-primary" href="https://wa.me/31600000000" rel="noopener noreferrer" target="_blank" data-i18n="inquire.wa.button">Message on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="aside-block">
+            <h3 data-i18n="inquire.mail.heading">Prefer plain email?</h3>
+            <p data-i18n="inquire.mail.text">Write directly and attach your drawings or reference photos.</p>
+            <div class="btn-row">
+              <!-- Replace YOUR_EMAIL@example.com with the real address (also in form.js) -->
+              <a class="btn btn-ghost" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+            </div>
+          </div>
+
+          <div class="aside-block">
+            <h3 data-i18n="legal.age.heading">18+ Age Requirement &amp; UPS Door Verification</h3>
+            <p data-i18n="inquire.aside.legal.text">Bladed items are delivered with an adult signature and an ID check by UPS. Import rules remain the responsibility of the buyer.</p>
+            <div class="btn-row">
+              <a class="btn btn-ghost" href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p data-i18n="common.footer">© 2026 [Forge Name] — Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
+    <ul class="footer-links">
+      <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+      <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
+      <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+      <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="form.js" defer></script>
+</body>
+</html>

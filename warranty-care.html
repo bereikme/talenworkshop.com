@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.care.title">Care &amp; Warranty — [Forge Name]</title>
+<meta name="description" data-i18n-attr="content:meta.care.desc" content="What the warranty covers, how to maintain steel, bows and shields, and how to arrange a repair.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='13' y='5' width='6' height='13' fill='%23B87333'/%3E%3Cpath d='M5 19h22l-5 8H10z' fill='%23B87333'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">[Forge Name]</span>
+      <span class="brand-sub" data-i18n="common.brandSub">Staphorst Historical Forge</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:common.menu">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" data-i18n-attr="aria-label:common.navLabel">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+        <li><a href="forge.html" data-i18n="nav.forge">The Forge</a></li>
+        <li><a href="warranty-care.html" aria-current="page" data-i18n="nav.care">Care &amp; Warranty</a></li>
+        <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+        <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+      </ul>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langLabel">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="care.eyebrow">Ownership</p>
+        <h1 data-i18n="care.heading">Warranty, Care &amp; Repair</h1>
+      </div>
+
+      <article class="prose">
+        <h2 data-i18n="care.wear.heading">Normal Use vs. Wear &amp; Tear</h2>
+        <p data-i18n="care.wear.text">Every piece is built to function within its intended historical role. However, wood, rawhide, bowstrings, leather, and steel are natural materials that experience wear through use. Structural manufacturing defects are covered under warranty; normal wear, battle nicks on shields, string replacement, surface rust from neglect, or misuse (such as dry-firing a bow or striking metal edges intentionally) are excluded.</p>
+      </article>
+
+      <article class="section-divider" style="margin-top: 3rem;">
+        <h2 data-i18n="care.maint.heading">Maintenance Guidelines</h2>
+        <ul class="care-list">
+          <li>
+            <span class="care-term" data-i18n="care.maint.steel.term">Steel (Swords &amp; Spears)</span>
+            <span data-i18n="care.maint.steel.text">Keep dry; wipe with a thin film of neutral oil (e.g., Ballistol or mineral oil) after handling.</span>
+          </li>
+          <li>
+            <span class="care-term" data-i18n="care.maint.bows.term">Longbows</span>
+            <span data-i18n="care.maint.bows.text">Never dry-fire. Unstring after shooting. Store horizontally in a stable, non-heated room away from direct radiators or dampness.</span>
+          </li>
+          <li>
+            <span class="care-term" data-i18n="care.maint.shields.term">Shields</span>
+            <span data-i18n="care.maint.shields.text">Store upright or flat in dry air; oil rawhide edges occasionally to prevent brittleness.</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="section-divider" style="margin-top: 3rem;">
+        <h2 data-i18n="care.repair.heading">Repair &amp; Restoration Service</h2>
+        <p data-i18n="care.repair.text">Damage from active use happens. Send clear photos via email or WhatsApp to discuss repair, re-hilting, rimming replacement, or refurbishment options.</p>
+        <div class="btn-row">
+          <!-- Replace YOUR_EMAIL@example.com with the real address -->
+          <a class="btn btn-ghost" href="mailto:YOUR_EMAIL@example.com" data-i18n="care.repair.email">Send photos by email</a>
+          <!-- Replace 31600000000 with the real WhatsApp number -->
+          <a class="btn btn-ghost" href="https://wa.me/31600000000" rel="noopener noreferrer" target="_blank" data-i18n="care.repair.whatsapp">Message on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p data-i18n="common.footer">© 2026 [Forge Name] — Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
+    <ul class="footer-links">
+      <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+      <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
+      <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+      <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+</body>
+</html>

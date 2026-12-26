@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.products.title">Craft &amp; Pricing — [Forge Name]</title>
+<meta name="description" data-i18n-attr="content:meta.products.desc" content="Indicative starting prices and lead times for handmade longbows, shields, spears and swords.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='13' y='5' width='6' height='13' fill='%23B87333'/%3E%3Cpath d='M5 19h22l-5 8H10z' fill='%23B87333'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">[Forge Name]</span>
+      <span class="brand-sub" data-i18n="common.brandSub">Staphorst Historical Forge</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" data-i18n-attr="aria-label:common.menu">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" data-i18n-attr="aria-label:common.navLabel">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="products.html" aria-current="page" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+        <li><a href="forge.html" data-i18n="nav.forge">The Forge</a></li>
+        <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
+        <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+        <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+      </ul>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langLabel">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="products.eyebrow">Craft &amp; pricing</p>
+        <h1 data-i18n="products.heading">Craft, indicative prices &amp; lead times</h1>
+        <p class="lede" data-i18n="products.intro">Everything below is made to order. Dimensions, draw weight, era, and finish are set per commission.</p>
+      </div>
+
+      <!-- Waitlist banner — update the text in i18n.js (products.waitlist.text) -->
+      <div class="banner">
+        <span class="banner-label" data-i18n="products.waitlist.label">Waitlist</span>
+        <p data-i18n="products.waitlist.text">Current waitlist indication: 4–6 weeks before new commission slots open.</p>
+      </div>
+
+      <p class="disclaimer" data-i18n="products.disclaimer">All prices listed below are indicative starting prices and subject to a final custom quote.</p>
+
+      <!-- ===================== LONGBOWS ===================== -->
+      <article class="product scroll-anchor" id="longbows">
+        <div>
+          <h2 data-i18n="products.bows.title">Longbows</h2>
+          <p data-i18n="products.bows.intro">Staves are selected per bow and tillered to the draw length and draw weight you specify.</p>
+
+          <div class="meta-row">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.price">Indicative price</span>
+              <span class="meta-value" data-i18n="products.bows.price">From €280</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.lead">Lead time</span>
+              <span class="meta-value" data-i18n="products.bows.lead">8–14 weeks (arrows: 2–4 weeks)</span>
+            </div>
+          </div>
+
+          <ul class="style-list">
+            <li>
+              <h4 data-i18n="products.bows.s1.title">Viking Age Flatbow / Holmegaard-inspired</h4>
+              <p data-i18n="products.bows.s1.text">Broad limbs, fast recovery, suited for historical shooting.</p>
+            </li>
+            <li>
+              <h4 data-i18n="products.bows.s2.title">Medieval English Longbow (D-section)</h4>
+              <p data-i18n="products.bows.s2.text">Traditional heavy profile tillered to your requested draw weight.</p>
+            </li>
+            <li>
+              <h4 data-i18n="products.bows.s3.title">Custom Matched Arrows</h4>
+              <p data-i18n="products.bows.s3.text">Hand-fletched wooden shafts matched to bow spine and historical point styles.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Replace with <img src="images/longbow.jpg" alt="…"> when photos arrive -->
+        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+      </article>
+
+      <!-- ===================== SHIELDS ===================== -->
+      <article class="product scroll-anchor" id="shields">
+        <div>
+          <h2 data-i18n="products.shields.title">Shields</h2>
+          <p data-i18n="products.shields.text">Plank-built or laminated wooden cores tailored to your historical era—center-grip round shields for the Viking Age, kite or heater shields for Medieval periods. Finished with rawhide rimming, linen facing, and hand-forged bosses where applicable.</p>
+
+          <div class="meta-row">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.price">Indicative price</span>
+              <span class="meta-value" data-i18n="products.shields.price">From €220</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.lead">Lead time</span>
+              <span class="meta-value" data-i18n="products.shields.lead">6–10 weeks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+      </article>
+
+      <!-- ===================== SPEARS ===================== -->
+      <article class="product scroll-anchor" id="spears">
+        <div>
+          <h2 data-i18n="products.spears.title">Spears</h2>
+          <p data-i18n="products.spears.text">Hand-forged socketed spearheads based on archaeological finds. Available blunt for controlled reenactment use or sharp for historical collection. Shafts are supplied locally or by arrangement due to shipping length.</p>
+
+          <div class="meta-row">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.price">Indicative price</span>
+              <span class="meta-value" data-i18n="products.spears.price">From €160 (head only or mounted)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.lead">Lead time</span>
+              <span class="meta-value" data-i18n="products.spears.lead">4–8 weeks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+      </article>
+
+      <!-- ===================== SWORDS ===================== -->
+      <article class="product scroll-anchor" id="swords">
+        <div>
+          <h2 data-i18n="products.swords.title">Swords</h2>
+          <p data-i18n="products.swords.text">Period-accurate single-handed Viking Age swords, arming swords, and late Medieval blades. Focused on distal taper, point of balance, heat treatment, and solid hilt assembly rather than wall-hanger aesthetics.</p>
+
+          <div class="meta-row">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.price">Indicative price</span>
+              <span class="meta-value" data-i18n="products.swords.price">From €650</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="products.label.lead">Lead time</span>
+              <span class="meta-value" data-i18n="products.swords.lead">12–20 weeks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== FILM & FANTASY ===================== -->
+  <section class="section">
+    <div class="container section-divider">
+      <div class="notice">
+        <h3 data-i18n="products.film.heading">Film &amp; Fantasy Requests</h3>
+        <p data-i18n="products.film.text">Requests inspired by film, television, or fantasy settings can sometimes be accommodated if the underlying geometry remains historically plausible and structurally sound. Unrealistic, oversized, or purely fictional constructions are declined.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2 data-i18n="home.band.heading">Have a piece in mind?</h2>
+      <p class="lede" data-i18n="home.band.text">Describe the era, the dimensions, and what it is for. You will receive a quote with a lead time and a slot in the schedule.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="inquire.html" data-i18n="home.cta.primary">Request a Commission</a>
+        <a class="btn btn-ghost" href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p data-i18n="common.footer">© 2026 [Forge Name] — Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
+    <ul class="footer-links">
+      <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
+      <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
+      <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
+      <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+</body>
+</html>
