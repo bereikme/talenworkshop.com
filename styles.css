@@ -785,3 +785,54 @@ select option { background: var(--bg-raised); color: var(--ink); }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Reference plates and bibliographies (typology.html)
+   -------------------------------------------------------------------------- */
+
+.plate {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.plate h2 { margin-bottom: 1.5rem; }
+.plate .media { margin-bottom: 1.75rem; }
+.plate p { color: var(--ink-muted); }
+
+.refs-label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+  margin: 2rem 0 0;
+}
+
+.refs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 76ch;
+}
+
+.refs li {
+  border-top: 1px solid var(--line);
+  padding-block: 1rem;
+  margin: 0;
+}
+
+.refs cite {
+  display: block;
+  font-style: normal;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.refs span {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900"
+     font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C48A47"/>
+      <stop offset="1" stop-color="#8A5324"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#181816"/>
+
+  <!-- date axis: 700 AD at y=820, 1100 AD at y=80 -->
+  <line x1="96" y1="60" x2="96" y2="840" stroke="#F2EFE9" stroke-opacity="0.35" stroke-width="2"/>
+  <g stroke="#F2EFE9" stroke-opacity="0.12" stroke-width="1">
+    <line x1="96" y1="820" x2="1160" y2="820"/>
+    <line x1="96" y1="635" x2="1160" y2="635"/>
+    <line x1="96" y1="450" x2="1160" y2="450"/>
+    <line x1="96" y1="265" x2="1160" y2="265"/>
+    <line x1="96" y1="80"  x2="1160" y2="80"/>
+  </g>
+  <g fill="#A39E93" font-size="20" text-anchor="end">
+    <text x="80" y="827">700</text>
+    <text x="80" y="642">800</text>
+    <text x="80" y="457">900</text>
+    <text x="80" y="272">1000</text>
+    <text x="80" y="87">1100</text>
+  </g>
+  <text x="96" y="36" fill="#C48A47" font-size="18" letter-spacing="3">AD</text>
+
+  <!-- each group: tip sits on its date line, shaft trails down -->
+  <g fill="url(#copper)">
+
+    <!-- 1. narrow lanceolate, 8th c. -->
+    <g transform="translate(190,660)">
+      <path d="M0 0 L13 86 L10 196 L-10 196 L-13 86 Z"/>
+      <rect x="-11" y="196" width="22" height="54" rx="3"/>
+      <line x1="0" y1="250" x2="0" y2="330" stroke="#A39E93" stroke-width="3"/>
+      <line x1="0" y1="14" x2="0" y2="190" stroke="#111110" stroke-opacity="0.35" stroke-width="2.5"/>
+      <text y="368" fill="#A39E93" font-size="17" text-anchor="middle">narrow lanceolate</text>
+      <text y="392" fill="#6F6A62" font-size="15" text-anchor="middle">8th century</text>
+    </g>
+
+    <!-- 2. broad leaf, 8th-9th c. -->
+    <g transform="translate(350,600)">
+      <path d="M0 0 Q32 84 22 186 L-22 186 Q-32 84 0 0 Z"/>
+      <rect x="-12" y="186" width="24" height="56" rx="3"/>
+      <line x1="0" y1="242" x2="0" y2="322" stroke="#A39E93" stroke-width="3"/>
+      <line x1="0" y1="18" x2="0" y2="182" stroke="#111110" stroke-opacity="0.35" stroke-width="2.5"/>
+      <text y="360" fill="#A39E93" font-size="17" text-anchor="middle">broad leaf</text>
+      <text y="384" fill="#6F6A62" font-size="15" text-anchor="middle">8th-9th century</text>
+    </g>
+
+    <!-- 3. angular diamond, 9th c. -->
+    <g transform="translate(510,520)">
+      <path d="M0 0 L25 104 L0 192 L-25 104 Z"/>
+      <rect x="-11" y="186" width="22" height="52" rx="3"/>
+      <line x1="0" y1="238" x2="0" y2="318" stroke="#A39E93" stroke-width="3"/>
+      <text y="356" fill="#A39E93" font-size="17" text-anchor="middle">angular, diamond section</text>
+      <text y="380" fill="#6F6A62" font-size="15" text-anchor="middle">9th century</text>
+    </g>
+
+    <!-- 4. winged, 9th c. -->
+    <g transform="translate(680,470)">
+      <path d="M0 0 Q26 70 18 164 L-18 164 Q-26 70 0 0 Z"/>
+      <path d="M-18 164 L-44 150 L-40 178 Z"/>
+      <path d="M18 164 L44 150 L40 178 Z"/>
+      <rect x="-11" y="170" width="22" height="56" rx="3"/>
+      <line x1="0" y1="226" x2="0" y2="306" stroke="#A39E93" stroke-width="3"/>
+      <text y="344" fill="#A39E93" font-size="17" text-anchor="middle">winged head</text>
+      <text y="368" fill="#6F6A62" font-size="15" text-anchor="middle">9th century</text>
+    </g>
+
+    <!-- 5. long slender, 10th c. -->
+    <g transform="translate(840,330)">
+      <path d="M0 0 L11 110 L9 250 L-9 250 L-11 110 Z"/>
+      <rect x="-10" y="250" width="20" height="60" rx="3"/>
+      <line x1="0" y1="310" x2="0" y2="390" stroke="#A39E93" stroke-width="3"/>
+      <line x1="0" y1="16" x2="0" y2="246" stroke="#111110" stroke-opacity="0.35" stroke-width="2.5"/>
+      <text y="428" fill="#A39E93" font-size="17" text-anchor="middle">long slender blade</text>
+      <text y="452" fill="#6F6A62" font-size="15" text-anchor="middle">10th century</text>
+    </g>
+
+    <!-- 6. decorated socket, 10th-11th c. -->
+    <g transform="translate(1000,240)">
+      <path d="M0 0 Q24 90 16 196 L-16 196 Q-24 90 0 0 Z"/>
+      <rect x="-13" y="196" width="26" height="64" rx="3"/>
+      <g stroke="#111110" stroke-opacity="0.45" stroke-width="4">
+        <line x1="-13" y1="210" x2="13" y2="210"/>
+        <line x1="-13" y1="224" x2="13" y2="224"/>
+        <line x1="-13" y1="238" x2="13" y2="238"/>
+      </g>
+      <line x1="0" y1="260" x2="0" y2="340" stroke="#A39E93" stroke-width="3"/>
+      <text y="378" fill="#A39E93" font-size="17" text-anchor="middle">inlaid socket</text>
+      <text y="402" fill="#6F6A62" font-size="15" text-anchor="middle">10th-11th century</text>
+    </g>
+
+    <!-- 7. heavy broad blade, 11th c. -->
+    <g transform="translate(1140,150)">
+      <path d="M0 0 Q36 96 26 206 L-26 206 Q-36 96 0 0 Z"/>
+      <rect x="-13" y="206" width="26" height="58" rx="3"/>
+      <line x1="0" y1="264" x2="0" y2="344" stroke="#A39E93" stroke-width="3"/>
+      <line x1="0" y1="20" x2="0" y2="202" stroke="#111110" stroke-opacity="0.35" stroke-width="2.5"/>
+      <text x="-30" y="382" fill="#A39E93" font-size="17" text-anchor="middle">heavy broad blade</text>
+      <text x="-30" y="406" fill="#6F6A62" font-size="15" text-anchor="middle">11th century</text>
+    </g>
+  </g>
+
+  <text x="96" y="876" fill="#6F6A62" font-size="16">
+    Shapes shown by date of use. Drawn for this site; not a reproduction of a published plate.
+  </text>
+</svg>

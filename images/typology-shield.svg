@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520"
+     font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C48A47"/>
+      <stop offset="1" stop-color="#8A5324"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="#181816"/>
+
+  <!-- board in cross-section: thick at the centre, thin at the rim -->
+  <path d="M160 272 Q600 236 1040 272 L1040 286 Q600 262 160 286 Z" fill="#2A2621"
+        stroke="#C48A47" stroke-opacity="0.6" stroke-width="2"/>
+
+  <!-- plank joints -->
+  <g stroke="#C48A47" stroke-opacity="0.3" stroke-width="2">
+    <line x1="320" y1="258" x2="320" y2="280"/>
+    <line x1="460" y1="250" x2="460" y2="274"/>
+    <line x1="740" y1="250" x2="740" y2="274"/>
+    <line x1="880" y1="258" x2="880" y2="280"/>
+  </g>
+
+  <!-- rawhide rim -->
+  <path d="M160 272 Q142 279 160 286 Z" fill="url(#copper)"/>
+  <path d="M1040 272 Q1058 279 1040 286 Z" fill="url(#copper)"/>
+
+  <!-- iron boss over the hand hole -->
+  <path d="M520 254 Q600 170 680 254 Z" fill="url(#copper)"/>
+  <rect x="512" y="250" width="176" height="10" rx="4" fill="url(#copper)"/>
+
+  <!-- grip behind the boss -->
+  <rect x="540" y="286" width="120" height="14" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.6" stroke-width="2"/>
+
+  <!-- labels -->
+  <g stroke="#A39E93" stroke-width="1.5" stroke-dasharray="4 6">
+    <line x1="600" y1="186" x2="600" y2="120"/>
+    <line x1="1040" y1="278" x2="1040" y2="200"/>
+    <line x1="600" y1="300" x2="600" y2="370"/>
+    <line x1="300" y1="264" x2="300" y2="372"/>
+  </g>
+  <g fill="#A39E93" font-size="19" text-anchor="middle">
+    <text x="600" y="108">hand-forged iron boss over the hand hole</text>
+    <text x="1040" y="188">rawhide rim, stitched wet</text>
+    <text x="600" y="394">single central grip</text>
+    <text x="300" y="396">planked board, 7-12 mm at the centre</text>
+    <text x="300" y="420" fill="#6F6A62" font-size="16">tapering to 5-6 mm at the rim</text>
+  </g>
+
+  <text x="160" y="488" fill="#6F6A62" font-size="16">
+    Cross-section through the middle of a Viking Age round shield. Thickness is exaggerated for clarity.
+  </text>
+</svg>

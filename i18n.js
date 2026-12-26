@@ -232,6 +232,58 @@
 
       "forge.location.heading": "Where Staphorst is",
       "forge.location.text": "Staphorst is a village in the province of Overijssel, in the east of the Netherlands, between Zwolle and Meppel. By car it is roughly an hour and a half from Amsterdam, a little over an hour from the German border at Enschede, and twenty minutes from Zwolle station. Pickup is by appointment; everything else goes by insured UPS.",
+      "nav.typology": "Typologies",
+      "meta.typology.title": "Typologies & references - Talen Workshop",
+      "meta.typology.desc": "The typologies, literature and museum collections behind the pieces made in Staphorst.",
+
+      "typo.eyebrow": "Reference",
+      "typo.heading": "Typologies & references",
+      "typo.intro": "Not sure yet what to ask for? Work backwards from the finds. This page is the shelf behind the bench: the shapes, the books, and the collections most commissions start from.",
+      "typo.what.heading": "What a typology is",
+      "typo.what.text": "Archaeologists sort finds into families by shape, then hang a code on each family. It is a filing system, nothing more, but it is the one everybody in this trade speaks. Say \"a tenth-century sword with a tea-cosy pommel\" instead of \"a Viking sword\" and the quote comes back faster, and much closer to what you had in mind.",
+      "typo.what.text2": "You do not need the codes to order something. A photograph of a museum case, a page from a book, a rough sketch on the back of an envelope: all of it works. The codes just save a few rounds of email.",
+      "typo.note": "The plates on this page were drawn for this site. They show shape families by rough date, not the numbered types of any published typology. Where a code matters - on an invoice, in a group\u2019s kit standard - check it against the literature below rather than against these drawings.",
+
+      "typo.spears.heading": "Spearheads, 8th to 11th century",
+      "typo.spears.text": "The spear was the ordinary weapon of the Viking Age, and the shapes move with the centuries. Early heads tend to be narrow and lance-like. Through the ninth century the blade broadens, some get wings at the socket, and by the eleventh the heaviest heads are wide enough to be mistaken at a glance for a short sword on a pole.",
+      "typo.spears.text2": "That matters for a commission in one practical way: a narrow eighth-century head and a broad eleventh-century head feel completely different on the same shaft. If the spear is for fighting rather than display, say so early, because the balance follows the head.",
+
+      "typo.swords.heading": "Sword hilts, 9th to 15th century",
+      "typo.swords.text": "Blades change slowly; hilts change constantly, which is why dating a sword usually starts at the pommel. The lobed pommels of the ninth century give way to the solid tea-cosy shape, then to the brazil-nut, and after that the long straight guard and disc pommel that most people picture when they hear the word knight.",
+      "typo.swords.text2": "Grip length is the other giveaway. A Viking Age grip is short enough that the hand is nearly pinched between guard and pommel; by the fifteenth century there is room for a second hand. Decide which century you are in before you decide anything else.",
+
+      "typo.shields.heading": "Round shields",
+      "typo.shields.text": "The round shields recovered from the Gokstad ship are the usual reference: a flat board of planks, roughly 94 centimetres across, with a hole in the middle, a single grip behind it and an iron boss over the hand. No arm straps. The board is thin - thinner than most people expect - and that is deliberate, because a shield that survives every blow is too heavy to carry all day.",
+      "typo.shields.text2": "Reenactment groups usually set their own rules on edge thickness, rim material and boss depth, and those rules override the archaeology. Send the standard you fight under and the build follows it.",
+
+      "typo.bows.heading": "Bows",
+      "typo.bows.text": "Two traditions sit behind almost every bow ordered here. The flatbow of the northern finds - broad limbs, flat belly, the Holmegaard bows in Copenhagen being the famous example - and the deep D-sectioned English warbow, best known from the staves raised with the Mary Rose.",
+      "typo.bows.text2": "The difference is not decoration. A flatbow spreads the strain over a wide limb and tolerates a shorter draw; a D-section stacks the wood deep and wants a long draw and a strong archer. Pick the tradition first, then the weight.",
+
+      "typo.museums.heading": "Collections worth the trip",
+      "typo.museums.text": "Nationalmuseet in Copenhagen and Statens historiska museer in Stockholm hold the deepest Viking Age collections, and the Norwegian university museums put much of their material online through unimus.no. Closer to the workshop: the Rijksmuseum van Oudheden in Leiden for the national archaeology, and the Drents Museum in Assen for the bog and grave finds of the northern Netherlands. Both are an easy day from Staphorst.",
+
+      "typo.refs.label": "Reading",
+      "typo.ref.petersen": "The volume everyone still cites. Sorts Norwegian sword hilts into lettered types, and does the same for spearheads.",
+      "typo.ref.solberg": "A finer chronology for spearheads than Petersen managed, and the reason so many spear discussions quote numbered types.",
+      "typo.ref.hjardar": "Readable, well drawn, and a sane place to start before opening a dissertation.",
+      "typo.ref.oakeshott1": "The medieval reference: blade and hilt types set against dated examples.",
+      "typo.ref.oakeshott2": "Older and broader, and still the best single introduction to how weapons develop.",
+      "typo.ref.peirce": "Photographs and measurements of surviving blades, which is what you actually need for weight and balance.",
+      "typo.ref.geibig": "German, rigorous, and the clearest account of what happens as the Viking Age ends.",
+      "typo.ref.moilanen": "On pattern-welded and inlaid blades, with the metallurgy kept honest.",
+      "typo.ref.nicolaysen": "The original excavation report for the Gokstad ship and its shields; long out of copyright and easy to find scanned.",
+      "typo.ref.tbb": "Four volumes of practical bowyery: stave selection, tillering, and why a bow takes a set.",
+      "typo.ref.hardy": "How the warbow was used, drawn, and lost, written for readers rather than specialists.",
+      "typo.ref.maryrose": "The bows and arrows raised with the ship, measured and published.",
+
+      "typo.cta.heading": "Found something?",
+      "typo.cta.text": "Send the reference with your inquiry - a book page, a museum number, a photograph of a case. The closer the starting point, the shorter the conversation.",
+
+      "media.alt.typospears": "Drawn plate: seven spearhead shapes placed against a date axis from 700 to 1100 AD",
+      "media.alt.typoswords": "Drawn plate: six sword hilts from the lobed pommel of the 9th century to a 15th-century hand-and-a-half grip",
+      "media.alt.typoshield": "Drawn cross-section of a round shield showing board taper, iron boss, central grip and rawhide rim",
+      "media.caption.plate": "Drawn for this site, after the shapes described in the literature below",
       "inquire.mail.text": "Write directly and attach your drawings or reference photos."
     },
 
@@ -443,6 +495,58 @@
 
       "forge.location.heading": "Waar Staphorst ligt",
       "forge.location.text": "Staphorst is een dorp in Overijssel, in het oosten van Nederland, tussen Zwolle en Meppel. Met de auto is het ongeveer anderhalf uur vanaf Amsterdam, iets meer dan een uur vanaf de Duitse grens bij Enschede en twintig minuten vanaf station Zwolle. Afhalen gaat op afspraak; al het andere gaat met verzekerd UPS-transport.",
+      "nav.typology": "Typologie\u00EBn",
+      "meta.typology.title": "Typologie\u00EBn & bronnen - Talen Workshop",
+      "meta.typology.desc": "De typologie\u00EBn, literatuur en museumcollecties achter de stukken die in Staphorst gemaakt worden.",
+
+      "typo.eyebrow": "Naslag",
+      "typo.heading": "Typologie\u00EBn & bronnen",
+      "typo.intro": "Nog geen idee wat je precies wilt vragen? Werk terug vanaf de vondsten. Deze pagina is de boekenplank achter de werkbank: de vormen, de boeken en de collecties waar de meeste opdrachten bij beginnen.",
+      "typo.what.heading": "Wat een typologie is",
+      "typo.what.text": "Archeologen sorteren vondsten op vorm in families en plakken op elke familie een code. Meer dan een archiefsysteem is het niet, maar het is wel het systeem dat iedereen in dit vak spreekt. Zeg \"een tiende-eeuws zwaard met een theemuts-pommel\" in plaats van \"een Vikingzwaard\" en de offerte komt sneller terug, en veel dichter bij wat je voor ogen had.",
+      "typo.what.text2": "Je hebt die codes niet nodig om iets te bestellen. Een foto van een vitrine, een bladzijde uit een boek, een schets op de achterkant van een envelop: het werkt allemaal. De codes schelen alleen een paar rondjes mailen.",
+      "typo.note": "De platen op deze pagina zijn voor deze site getekend. Ze tonen vormfamilies bij benadering op datum, niet de genummerde types van een gepubliceerde typologie. Waar een code er echt toe doet - op een factuur, in de kitregels van een groep - controleer die dan in de literatuur hieronder en niet aan de hand van deze tekeningen.",
+
+      "typo.spears.heading": "Speerpunten, 8e tot 11e eeuw",
+      "typo.spears.text": "De speer was het gewone wapen van de Vikingtijd, en de vormen schuiven mee met de eeuwen. Vroege punten zijn meestal smal en lansachtig. In de loop van de negende eeuw wordt het blad breder, sommige krijgen vleugels bij de koker, en in de elfde eeuw zijn de zwaarste punten breed genoeg om op het eerste gezicht door te gaan voor een kort zwaard op een stok.",
+      "typo.spears.text2": "Voor een opdracht maakt dat op \u00E9\u00E9n praktisch punt verschil: een smalle achtste-eeuwse punt en een brede elfde-eeuwse punt voelen op dezelfde schacht totaal anders. Is de speer bedoeld om mee te vechten in plaats van om te tonen, zeg dat dan meteen, want de balans volgt de punt.",
+
+      "typo.swords.heading": "Zwaardgevesten, 9e tot 15e eeuw",
+      "typo.swords.text": "Klingen veranderen langzaam, gevesten voortdurend; daarom begint het dateren van een zwaard bijna altijd bij de pommel. De gelobde pommels van de negende eeuw maken plaats voor de massieve theemutsvorm, daarna voor de paranoot, en vervolgens voor de lange rechte pareerstang met schijfpommel die de meeste mensen voor zich zien bij het woord ridder.",
+      "typo.swords.text2": "De greeplengte is de tweede verklikker. Een Vikinggreep is zo kort dat de hand bijna klem zit tussen pareerstang en pommel; in de vijftiende eeuw is er ruimte voor een tweede hand. Kies dus eerst de eeuw, pas daarna de rest.",
+
+      "typo.shields.heading": "Ronde schilden",
+      "typo.shields.text": "De ronde schilden uit het Gokstadschip zijn de gebruikelijke maatstaf: een plat bord van planken, ongeveer 94 centimeter in doorsnee, met een gat in het midden, daarachter \u00E9\u00E9n greep en daaroverheen een ijzeren schildknop. Geen armriemen. Het bord is dun - dunner dan de meeste mensen verwachten - en dat is met opzet, want een schild dat elke klap overleeft is te zwaar om een hele dag te dragen.",
+      "typo.shields.text2": "Reenactmentgroepen stellen meestal hun eigen regels aan randdikte, randmateriaal en de diepte van de schildknop, en die regels gaan v\u00F3\u00F3r de archeologie. Stuur de standaard waaronder je vecht en de bouw volgt die.",
+
+      "typo.bows.heading": "Bogen",
+      "typo.bows.text": "Achter vrijwel elke boog die hier besteld wordt zitten twee tradities. De flatbow van de noordelijke vondsten - brede bladen, platte buik, met de Holmegaardbogen in Kopenhagen als beroemdste voorbeeld - en de diepe Engelse warbow met D-profiel, het best bekend van de stafhouten die met de Mary Rose zijn geborgen.",
+      "typo.bows.text2": "Dat verschil is geen versiering. Een flatbow verdeelt de spanning over een breed blad en verdraagt een kortere trek; een D-profiel stapelt het hout in de diepte en vraagt om een lange trek en een sterke schutter. Kies eerst de traditie, dan pas het gewicht.",
+
+      "typo.museums.heading": "Collecties die de reis waard zijn",
+      "typo.museums.text": "Nationalmuseet in Kopenhagen en Statens historiska museer in Stockholm hebben de diepste Vikingtijdcollecties, en de Noorse universiteitsmusea zetten veel van hun materiaal online via unimus.no. Dichter bij de werkplaats: het Rijksmuseum van Oudheden in Leiden voor de landelijke archeologie, en het Drents Museum in Assen voor de veen- en grafvondsten van Noord-Nederland. Allebei goed te doen op een dag vanuit Staphorst.",
+
+      "typo.refs.label": "Literatuur",
+      "typo.ref.petersen": "Het werk dat iedereen nog steeds aanhaalt. Sorteert Noorse zwaardgevesten in lettertypes, en doet hetzelfde voor speerpunten.",
+      "typo.ref.solberg": "Een fijnere chronologie voor speerpunten dan Petersen voor elkaar kreeg, en de reden dat speerdiscussies zo vaak genummerde types noemen.",
+      "typo.ref.hjardar": "Leesbaar, goed getekend, en een verstandig begin voordat je een proefschrift opslaat.",
+      "typo.ref.oakeshott1": "Het middeleeuwse standaardwerk: kling- en gevesttypes naast gedateerde voorbeelden.",
+      "typo.ref.oakeshott2": "Ouder en breder, en nog altijd de beste enkele inleiding op hoe wapens zich ontwikkelen.",
+      "typo.ref.peirce": "Foto\u2019s en maten van bewaard gebleven klingen, precies wat je nodig hebt voor gewicht en balans.",
+      "typo.ref.geibig": "Duits, streng, en het helderste verhaal over wat er gebeurt als de Vikingtijd afloopt.",
+      "typo.ref.moilanen": "Over damasten en ingelegde klingen, met de metallurgie eerlijk gehouden.",
+      "typo.ref.nicolaysen": "Het oorspronkelijke opgravingsverslag van het Gokstadschip en zijn schilden; allang rechtenvrij en makkelijk gescand te vinden.",
+      "typo.ref.tbb": "Vier delen praktische boogmakerij: stafselectie, tilleren, en waarom een boog zich zet.",
+      "typo.ref.hardy": "Hoe de warbow gebruikt, getrokken en verloren werd, geschreven voor lezers in plaats van specialisten.",
+      "typo.ref.maryrose": "De bogen en pijlen die met het schip zijn geborgen, opgemeten en gepubliceerd.",
+
+      "typo.cta.heading": "Iets gevonden?",
+      "typo.cta.text": "Stuur de bron mee met je aanvraag - een boekpagina, een museumnummer, een foto van een vitrine. Hoe scherper het beginpunt, hoe korter het gesprek.",
+
+      "media.alt.typospears": "Getekende plaat: zeven vormen speerpunt uitgezet tegen een tijdbalk van 700 tot 1100 na Chr.",
+      "media.alt.typoswords": "Getekende plaat: zes zwaardgevesten, van de gelobde pommel uit de 9e eeuw tot een anderhalfhandsgreep uit de 15e eeuw",
+      "media.alt.typoshield": "Getekende doorsnede van een rond schild met verlopende borddikte, ijzeren schildknop, centrale greep en perkamenten rand",
+      "media.caption.plate": "Voor deze site getekend, naar de vormen uit de literatuur hieronder",
       "inquire.mail.text": "Schrijf direct en voeg je tekeningen of referentiefoto\u2019s toe."
     }
   };

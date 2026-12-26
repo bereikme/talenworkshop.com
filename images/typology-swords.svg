@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620"
+     font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C48A47"/>
+      <stop offset="1" stop-color="#8A5324"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5E5A53"/>
+      <stop offset="0.45" stop-color="#B8B3A8"/>
+      <stop offset="1" stop-color="#5E5A53"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="#181816"/>
+  <line x1="60" y1="470" x2="1140" y2="470" stroke="#F2EFE9" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- 1. lobed pommel, 9th c. -->
+  <g transform="translate(160,140)">
+    <rect x="-16" y="120" width="32" height="200" fill="url(#steel)"/>
+    <rect x="-70" y="96" width="140" height="26" rx="5" fill="url(#copper)"/>
+    <rect x="-18" y="40" width="36" height="58" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <rect x="-56" y="18" width="112" height="24" rx="5" fill="url(#copper)"/>
+    <path d="M-50 18 q12 -34 24 0 q12 -34 24 0 q12 -34 24 0 q12 -34 24 0 Z" fill="url(#copper)"/>
+    <text y="372" fill="#A39E93" font-size="18" text-anchor="middle">lobed pommel</text>
+    <text y="396" fill="#6F6A62" font-size="15" text-anchor="middle">9th century</text>
+  </g>
+
+  <!-- 2. tea-cosy pommel, 10th c. -->
+  <g transform="translate(360,140)">
+    <rect x="-16" y="120" width="32" height="200" fill="url(#steel)"/>
+    <rect x="-66" y="96" width="132" height="24" rx="5" fill="url(#copper)"/>
+    <rect x="-18" y="42" width="36" height="56" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <path d="M-48 42 Q0 -10 48 42 Z" fill="url(#copper)"/>
+    <text y="372" fill="#A39E93" font-size="18" text-anchor="middle">tea-cosy pommel</text>
+    <text y="396" fill="#6F6A62" font-size="15" text-anchor="middle">10th century</text>
+  </g>
+
+  <!-- 3. brazil-nut pommel, 11th c. -->
+  <g transform="translate(560,140)">
+    <rect x="-16" y="120" width="32" height="200" fill="url(#steel)"/>
+    <path d="M-76 98 Q0 86 76 98 L72 120 Q0 110 -72 120 Z" fill="url(#copper)"/>
+    <rect x="-18" y="44" width="36" height="54" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <path d="M-54 44 Q0 2 54 44 L48 58 H-48 Z" fill="url(#copper)"/>
+    <text y="372" fill="#A39E93" font-size="18" text-anchor="middle">brazil-nut pommel</text>
+    <text y="396" fill="#6F6A62" font-size="15" text-anchor="middle">11th century</text>
+  </g>
+
+  <!-- 4. wheel pommel, 13th c. -->
+  <g transform="translate(760,140)">
+    <rect x="-15" y="120" width="30" height="200" fill="url(#steel)"/>
+    <rect x="-84" y="102" width="168" height="18" rx="5" fill="url(#copper)"/>
+    <rect x="-16" y="40" width="32" height="62" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <circle cx="0" cy="22" r="30" fill="url(#copper)"/>
+    <circle cx="0" cy="22" r="13" fill="#111110" fill-opacity="0.35"/>
+    <text y="372" fill="#A39E93" font-size="18" text-anchor="middle">wheel pommel</text>
+    <text y="396" fill="#6F6A62" font-size="15" text-anchor="middle">13th century</text>
+  </g>
+
+  <!-- 5. scent-stopper pommel, 14th c. -->
+  <g transform="translate(960,140)">
+    <rect x="-14" y="120" width="28" height="200" fill="url(#steel)"/>
+    <rect x="-90" y="104" width="180" height="16" rx="5" fill="url(#copper)"/>
+    <rect x="-15" y="36" width="30" height="68" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <path d="M-24 36 L-14 2 H14 L24 36 Z" fill="url(#copper)"/>
+    <text y="372" fill="#A39E93" font-size="18" text-anchor="middle">scent-stopper pommel</text>
+    <text y="396" fill="#6F6A62" font-size="15" text-anchor="middle">14th century</text>
+  </g>
+
+  <!-- 6. hand-and-a-half, 15th c. -->
+  <g transform="translate(1120,140)">
+    <rect x="-13" y="120" width="26" height="200" fill="url(#steel)"/>
+    <rect x="-86" y="106" width="172" height="14" rx="5" fill="url(#copper)"/>
+    <rect x="-14" y="24" width="28" height="82" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.5"/>
+    <circle cx="0" cy="10" r="22" fill="url(#copper)"/>
+    <text x="-40" y="372" fill="#A39E93" font-size="18" text-anchor="middle">hand-and-a-half grip</text>
+    <text x="-40" y="396" fill="#6F6A62" font-size="15" text-anchor="middle">15th century</text>
+  </g>
+
+  <text x="60" y="596" fill="#6F6A62" font-size="16">
+    Hilt shapes only, drawn to the same scale. Blade length and width vary far more than the hilt does.
+  </text>
+</svg>

@@ -15,6 +15,7 @@ the chosen language (`localStorage` key `forge-lang`), a functional preference.
 | --- | --- |
 | `index.html` | Home: hero, four categories, the five commissioning steps |
 | `products.html` | Craft, indicative prices, lead times, film & fantasy policy |
+| `typology.html` | Typologies and references: drawn plates per period plus a reading list |
 | `forge.html` | The workshop - placeholder structure for photos and video |
 | `warranty-care.html` | Warranty, maintenance guidelines, repair service |
 | `legal-safety.html` | 18+ verification, no-refund rule, import law, shipping |
@@ -117,6 +118,20 @@ the alt key, and dropping the caption:
 Write the `alt` text yourself and describe what is actually in the frame; a
 screen reader user gets nothing else. Keep photographs under roughly 300 kB and
 save them at twice the display width, no larger.
+
+### 6b. The reference plates
+
+`typology.html` carries three drawn plates: `typology-spears.svg` (shapes on a
+date axis, 700-1100), `typology-swords.svg` (six hilts, 9th to 15th century)
+and `typology-shield.svg` (a cross-section through a round shield). They are
+own work, drawn by shape family and deliberately **not** labelled with the type
+codes of any published typology, because those codes belong to their authors
+and getting one wrong on an invoice is worse than not using one.
+
+The bibliography under each section lists real, published works. Check the
+years against a library catalogue before the site goes public; they were
+written from memory and one wrong date in a reading list is the kind of thing a
+customer who owns the book will notice.
 
 ### 7. Domain
 
