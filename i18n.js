@@ -31,7 +31,7 @@
       "common.brandSub": "Historical forge & bowyer, Staphorst",
       "common.menu": "Menu",
       "common.navLabel": "Main navigation",
-      "common.langLabel": "Language",
+      "common.langSwitch": "Switch to Dutch",
       "common.footer": "\u00A9 2026 Talen Workshop - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.",
 
       "nav.home": "Home",
@@ -245,7 +245,8 @@
       "typo.note": "The plates on this page were drawn for this site. They show shape families by rough date, not the numbered types of any published typology. Where a code matters - on an invoice, in a group\u2019s kit standard - check it against the literature below rather than against these drawings.",
 
       "typo.spears.heading": "Spearheads, 8th to 11th century",
-      "typo.spears.text": "The spear was the ordinary weapon of the Viking Age, and the shapes move with the centuries. Early heads tend to be narrow and lance-like. Through the ninth century the blade broadens, some get wings at the socket, and by the eleventh the heaviest heads are wide enough to be mistaken at a glance for a short sword on a pole.",
+      "typo.spears.text": "A word on the dates first, because the label on the plate is a date range and not a period. The eighth century still belongs to the Merovingian and Vendel periods; the Viking Age proper runs from the 790s to the 1060s, so only the later shapes here are Viking in any strict sense. Solberg titled her study after both periods for exactly that reason.",
+      "typo.spears.text1b": "Within that span the spear is the ordinary weapon, and the shapes move with the centuries. Early heads tend to be narrow and lance-like. Through the ninth century the blade broadens, some get wings at the socket, and by the eleventh the heaviest heads are wide enough to be mistaken at a glance for a short sword on a pole.",
       "typo.spears.text2": "That matters for a commission in one practical way: a narrow eighth-century head and a broad eleventh-century head feel completely different on the same shaft. If the spear is for fighting rather than display, say so early, because the balance follows the head.",
 
       "typo.swords.heading": "Sword hilts, 9th to 15th century",
@@ -294,7 +295,7 @@
       "common.brandSub": "Historische smederij & boogmakerij, Staphorst",
       "common.menu": "Menu",
       "common.navLabel": "Hoofdnavigatie",
-      "common.langLabel": "Taal",
+      "common.langSwitch": "Schakel over naar Engels",
       "common.footer": "\u00A9 2026 Talen Workshop - Staphorst, Nederland. Handgemaakte historische wapens, schilden en langbogen.",
 
       "nav.home": "Home",
@@ -508,7 +509,8 @@
       "typo.note": "De platen op deze pagina zijn voor deze site getekend. Ze tonen vormfamilies bij benadering op datum, niet de genummerde types van een gepubliceerde typologie. Waar een code er echt toe doet - op een factuur, in de kitregels van een groep - controleer die dan in de literatuur hieronder en niet aan de hand van deze tekeningen.",
 
       "typo.spears.heading": "Speerpunten, 8e tot 11e eeuw",
-      "typo.spears.text": "De speer was het gewone wapen van de Vikingtijd, en de vormen schuiven mee met de eeuwen. Vroege punten zijn meestal smal en lansachtig. In de loop van de negende eeuw wordt het blad breder, sommige krijgen vleugels bij de koker, en in de elfde eeuw zijn de zwaarste punten breed genoeg om op het eerste gezicht door te gaan voor een kort zwaard op een stok.",
+      "typo.spears.text": "Eerst iets over de datering, want het opschrift bij de plaat is een periode in jaren en geen tijdvak. De achtste eeuw hoort nog bij de Merovingische tijd en de Vendeltijd; de Vikingtijd zelf loopt van de jaren 790 tot de jaren 1060, dus alleen de latere vormen hier zijn in strikte zin Vikings. Solberg noemde haar studie niet voor niets naar allebei de tijdvakken.",
+      "typo.spears.text1b": "Binnen die eeuwen is de speer het gewone wapen, en de vormen schuiven mee met de tijd. Vroege punten zijn meestal smal en lansachtig. In de loop van de negende eeuw wordt het blad breder, sommige krijgen vleugels bij de koker, en in de elfde eeuw zijn de zwaarste punten breed genoeg om op het eerste gezicht door te gaan voor een kort zwaard op een stok.",
       "typo.spears.text2": "Voor een opdracht maakt dat op \u00E9\u00E9n praktisch punt verschil: een smalle achtste-eeuwse punt en een brede elfde-eeuwse punt voelen op dezelfde schacht totaal anders. Is de speer bedoeld om mee te vechten in plaats van om te tonen, zeg dat dan meteen, want de balans volgt de punt.",
 
       "typo.swords.heading": "Zwaardgevesten, 9e tot 15e eeuw",
@@ -590,9 +592,11 @@
       });
     });
 
-    /* switcher state */
-    each(".lang-btn", function (btn) {
-      btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
+    /* the switcher shows the language you would move to, not the current one */
+    each("[data-lang-toggle]", function (btn) {
+      var other = lang === "en" ? "nl" : "en";
+      btn.setAttribute("data-lang", other);
+      btn.textContent = other.toUpperCase();
     });
 
     try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* storage blocked */ }
@@ -643,7 +647,7 @@
   /* --- boot ------------------------------------------------------------- */
 
   function init() {
-    each(".lang-btn", function (btn) {
+    each("[data-lang-toggle]", function (btn) {
       btn.addEventListener("click", function () {
         applyLanguage(btn.getAttribute("data-lang"));
       });

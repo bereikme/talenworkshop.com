@@ -175,9 +175,16 @@ add a privacy statement to the site if you do.
 | `data-i18n-attr="attr:key"` | sets an attribute; several pairs split by `;` |
 
 English is the default. To add a string: add the key to **both** `en` and `nl`,
-then reference it from the HTML. To add a third language, add a section to
-`DICT`, extend `SUPPORTED`, and add a button to the `.lang-switch` block in each
-page header.
+then reference it from the HTML.
+
+The header carries one `.lang-toggle` button, not a pair. It always shows the
+language you would move to, so it reads NL while the page is English. A third
+language would need a real menu there: add the section to `DICT`, extend
+`SUPPORTED`, and replace the single button with a list.
+
+The top bar holds four links; Home sits in the logo and only reappears as a
+link inside the mobile panel (`.nav-home`). Care & Warranty and Legal &
+Shipping live in the footer, which lists every page.
 
 ---
 

@@ -28,19 +28,14 @@
 
     <nav class="site-nav" id="siteNav" data-i18n-attr="aria-label:common.navLabel">
       <ul>
-        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li class="nav-home"><a href="index.html" data-i18n="nav.home">Home</a></li>
         <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
         <li><a href="typology.html" aria-current="page" data-i18n="nav.typology">Typologies</a></li>
         <li><a href="forge.html" data-i18n="nav.forge">The Forge</a></li>
-        <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
-        <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
-        <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
+        <li class="nav-cta"><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>
       </ul>
-      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.langLabel">
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-        <span aria-hidden="true">/</span>
-        <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
-      </div>
+      <button type="button" class="lang-toggle" data-lang-toggle data-lang="nl"
+              data-i18n-attr="aria-label:common.langSwitch" aria-label="Switch to Dutch">NL</button>
     </nav>
   </div>
 </header>
@@ -72,7 +67,8 @@
                alt="Drawn plate: seven spearhead shapes placed against a date axis from 700 to 1100 AD">
           <figcaption data-i18n="media.caption.plate">Drawn for this site, after the shapes described in the literature below</figcaption>
         </figure>
-        <p data-i18n="typo.spears.text">The spear was the ordinary weapon of the Viking Age, and the shapes move with the centuries.</p>
+        <p data-i18n="typo.spears.text">A word on the dates first, because the label on the plate is a date range and not a period.</p>
+        <p data-i18n="typo.spears.text1b">Within that span the spear is the ordinary weapon, and the shapes move with the centuries.</p>
         <p data-i18n="typo.spears.text2">That matters for a commission in one practical way.</p>
 
         <h3 class="refs-label" data-i18n="typo.refs.label">Reading</h3>
@@ -177,7 +173,8 @@
     <p data-i18n="common.footer">© 2026 Talen Workshop - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
     <ul class="footer-links">
       <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
-      <li><a href="typology.html" data-i18n="nav.typology">Typologies</a></li>
+      <li><a href="typology.html" aria-current="page" data-i18n="nav.typology">Typologies</a></li>
+      <li><a href="forge.html" data-i18n="nav.forge">The Forge</a></li>
       <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>
       <li><a href="legal-safety.html" data-i18n="nav.legal">Legal &amp; Shipping</a></li>
       <li><a href="inquire.html" data-i18n="nav.inquire">Inquire</a></li>

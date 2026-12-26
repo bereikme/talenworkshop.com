@@ -248,28 +248,38 @@ hr {
   border-bottom-color: var(--accent);
 }
 
-.lang-switch {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding-left: clamp(0.75rem, 1.8vw, 1.5rem);
-  border-left: 1px solid var(--line);
-  color: var(--ink-muted);
-  font-size: 0.78rem;
-}
-
-.lang-btn {
+.lang-toggle {
+  flex: none;
+  min-width: 3rem;
+  padding: 0.4rem 0.7rem;
+  margin-left: clamp(0.5rem, 1.5vw, 1.25rem);
   background: none;
-  border: 0;
-  padding: 0.25rem 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
   font: inherit;
-  letter-spacing: 0.12em;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
   color: var(--ink-muted);
   cursor: pointer;
-  transition: color 0.18s ease;
+  transition: color 0.18s ease, border-color 0.18s ease;
 }
-.lang-btn:hover { color: var(--ink); }
-.lang-btn[aria-pressed="true"] { color: var(--accent-soft); font-weight: 600; }
+.lang-toggle:hover { color: var(--accent-soft); border-color: var(--accent-soft); }
+
+/* Home lives in the logo on desktop, and in the panel on small screens */
+.nav-home { display: none; }
+
+.site-nav .nav-cta a {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  color: var(--ink);
+}
+.site-nav .nav-cta a:hover { border-color: var(--accent); color: var(--accent-soft); }
+.site-nav .nav-cta a[aria-current="page"] {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+}
 
 .nav-toggle {
   display: none;
@@ -317,12 +327,18 @@ hr {
   .site-nav li { width: 100%; border-top: 1px solid var(--line); }
   .site-nav a { display: block; width: 100%; padding-block: 0.9rem; font-size: 1rem; }
 
-  .lang-switch {
-    margin-top: 1.25rem;
-    padding-left: 0;
-    border-left: 0;
-    font-size: 0.9rem;
+  .nav-home { display: block; }
+
+  .lang-toggle {
+    margin: 1.25rem 0 0;
+    font-size: 0.85rem;
   }
+
+  .site-nav .nav-cta a {
+    border: 0;
+    padding: 0.9rem 0;
+  }
+  .site-nav .nav-cta a[aria-current="page"] { background: none; }
 }
 
 /* --------------------------------------------------------------------------
