@@ -44,16 +44,16 @@ Staphorst*. Change the name itself with:
 grep -rln "Talen Workshop" . | xargs sed -i 's/Talen Workshop/New Name/g'
 ```
 
-### 2. Contact email - `YOUR_EMAIL@example.com`
+### 2. Contact email - done
+
+Set to `info@talenworkshop.com` in three places: `CONTACT_EMAIL` in `form.js`
+(used to build the mailto the inquiry form opens), the "Prefer plain email?"
+block in `inquire.html`, and the repair button in `warranty-care.html`. To
+change it:
 
 ```bash
-grep -rn "YOUR_EMAIL@example.com" .
+grep -rln "info@talenworkshop.com" . | xargs sed -i 's/info@talenworkshop\.com/new@address.com/g'
 ```
-
-- `form.js` → `CONTACT_EMAIL` (**the one that matters** - it also rewrites the
-  mailto links on the inquiry page at load time)
-- `inquire.html` → the "Prefer plain email?" block
-- `warranty-care.html` → "Send photos by email"
 
 ### 3. WhatsApp number - `https://wa.me/31600000000`
 
@@ -128,10 +128,16 @@ own work, drawn by shape family and deliberately **not** labelled with the type
 codes of any published typology, because those codes belong to their authors
 and getting one wrong on an invoice is worse than not using one.
 
-The bibliography under each section lists real, published works. Check the
-years against a library catalogue before the site goes public; they were
-written from memory and one wrong date in a reading list is the kind of thing a
-customer who owns the book will notice.
+Each entry in the bibliography carries a link. Petersen 1919 is out of
+copyright and points at the full scan on archive.org; the rest point at their
+Open Library catalogue record, which shows editions and, where one exists, a
+borrowable copy. Solberg's 1984 dissertation has no record anywhere I could
+find, so it is marked as having no digital edition rather than linked to a
+guess.
+
+The links and the publication years come from Open Library's own search API.
+Click through them once before the site goes public: a wrong year in a reading
+list is exactly what a customer who owns the book will notice.
 
 ### 7. Domain
 

@@ -17,7 +17,10 @@
 
   /* ------------------------- CONFIGURATION ------------------------------ */
 
-  var CONTACT_EMAIL = "YOUR_EMAIL@example.com"; /* where inquiries go */
+  var CONTACT_EMAIL = "info@talenworkshop.com"; /* inquiries land here; the
+                                                   address also appears in
+                                                   inquire.html and
+                                                   warranty-care.html */
   var POST_ENDPOINT = ""; /* leave empty for mailto */
 
   /* ---------------------------------------------------------------------- */
@@ -127,16 +130,6 @@
         }
       });
     }
-
-    /* Keep the email address in the aside and the mailto links in step with
-       CONTACT_EMAIL, so there is only one place to edit. */
-    Array.prototype.forEach.call(
-      document.querySelectorAll('a[href^="mailto:YOUR_EMAIL@example.com"]'),
-      function (link) {
-        link.setAttribute("href", "mailto:" + CONTACT_EMAIL);
-        if (link.textContent.indexOf("@") !== -1) link.textContent = CONTACT_EMAIL;
-      }
-    );
   }
 
   if (document.readyState === "loading") {

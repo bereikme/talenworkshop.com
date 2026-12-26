@@ -852,3 +852,18 @@ select option { background: var(--bg-raised); color: var(--ink); }
   font-size: 0.92rem;
   color: var(--ink-muted);
 }
+
+.ref-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+}
+.ref-link::after { content: " \2197"; }
+.ref-link.is-missing {
+  color: #6F6A62;
+  cursor: default;
+}
+.ref-link.is-missing::after { content: ""; }

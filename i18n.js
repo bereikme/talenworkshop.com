@@ -262,7 +262,7 @@
       "typo.bows.text2": "The difference is not decoration. A flatbow spreads the strain over a wide limb and tolerates a shorter draw; a D-section stacks the wood deep and wants a long draw and a strong archer. Pick the tradition first, then the weight.",
 
       "typo.museums.heading": "Collections worth the trip",
-      "typo.museums.text": "Nationalmuseet in Copenhagen and Statens historiska museer in Stockholm hold the deepest Viking Age collections, and the Norwegian university museums put much of their material online through unimus.no. Closer to the workshop: the Rijksmuseum van Oudheden in Leiden for the national archaeology, and the Drents Museum in Assen for the bog and grave finds of the northern Netherlands. Both are an easy day from Staphorst.",
+      "typo.museums.text": "<a href=\"https://www.nationalmuseet.dk\" target=\"_blank\" rel=\"noopener noreferrer\">Nationalmuseet</a> in Copenhagen and <a href=\"https://historiska.se\" target=\"_blank\" rel=\"noopener noreferrer\">Statens historiska museer</a> in Stockholm hold the deepest Viking Age collections, and the Norwegian university museums put much of their material online through <a href=\"https://www.unimus.no\" target=\"_blank\" rel=\"noopener noreferrer\">unimus.no</a>. Closer to the workshop: the <a href=\"https://www.rmo.nl\" target=\"_blank\" rel=\"noopener noreferrer\">Rijksmuseum van Oudheden</a> in Leiden for the national archaeology, and the <a href=\"https://drentsmuseum.nl\" target=\"_blank\" rel=\"noopener noreferrer\">Drents Museum</a> in Assen for the bog and grave finds of the northern Netherlands. Both are an easy day from Staphorst.",
 
       "typo.refs.label": "Reading",
       "typo.ref.petersen": "The volume everyone still cites. Sorts Norwegian sword hilts into lettered types, and does the same for spearheads.",
@@ -278,6 +278,9 @@
       "typo.ref.hardy": "How the warbow was used, drawn, and lost, written for readers rather than specialists.",
       "typo.ref.maryrose": "The bows and arrows raised with the ship, measured and published.",
 
+      "typo.link.scan": "Full scan, archive.org",
+      "typo.link.record": "Catalogue record, Open Library",
+      "typo.link.none": "No digital edition traced",
       "typo.cta.heading": "Found something?",
       "typo.cta.text": "Send the reference with your inquiry - a book page, a museum number, a photograph of a case. The closer the starting point, the shorter the conversation.",
 
@@ -526,7 +529,7 @@
       "typo.bows.text2": "Dat verschil is geen versiering. Een flatbow verdeelt de spanning over een breed blad en verdraagt een kortere trek; een D-profiel stapelt het hout in de diepte en vraagt om een lange trek en een sterke schutter. Kies eerst de traditie, dan pas het gewicht.",
 
       "typo.museums.heading": "Collecties die de reis waard zijn",
-      "typo.museums.text": "Nationalmuseet in Kopenhagen en Statens historiska museer in Stockholm hebben de diepste Vikingtijdcollecties, en de Noorse universiteitsmusea zetten veel van hun materiaal online via unimus.no. Dichter bij de werkplaats: het Rijksmuseum van Oudheden in Leiden voor de landelijke archeologie, en het Drents Museum in Assen voor de veen- en grafvondsten van Noord-Nederland. Allebei goed te doen op een dag vanuit Staphorst.",
+      "typo.museums.text": "<a href=\"https://www.nationalmuseet.dk\" target=\"_blank\" rel=\"noopener noreferrer\">Nationalmuseet</a> in Kopenhagen en <a href=\"https://historiska.se\" target=\"_blank\" rel=\"noopener noreferrer\">Statens historiska museer</a> in Stockholm hebben de diepste Vikingtijdcollecties, en de Noorse universiteitsmusea zetten veel van hun materiaal online via <a href=\"https://www.unimus.no\" target=\"_blank\" rel=\"noopener noreferrer\">unimus.no</a>. Dichter bij de werkplaats: het <a href=\"https://www.rmo.nl\" target=\"_blank\" rel=\"noopener noreferrer\">Rijksmuseum van Oudheden</a> in Leiden voor de landelijke archeologie, en het <a href=\"https://drentsmuseum.nl\" target=\"_blank\" rel=\"noopener noreferrer\">Drents Museum</a> in Assen voor de veen- en grafvondsten van Noord-Nederland. Allebei goed te doen op een dag vanuit Staphorst.",
 
       "typo.refs.label": "Literatuur",
       "typo.ref.petersen": "Het werk dat iedereen nog steeds aanhaalt. Sorteert Noorse zwaardgevesten in lettertypes, en doet hetzelfde voor speerpunten.",
@@ -542,6 +545,9 @@
       "typo.ref.hardy": "Hoe de warbow gebruikt, getrokken en verloren werd, geschreven voor lezers in plaats van specialisten.",
       "typo.ref.maryrose": "De bogen en pijlen die met het schip zijn geborgen, opgemeten en gepubliceerd.",
 
+      "typo.link.scan": "Volledige scan, archive.org",
+      "typo.link.record": "Catalogusvermelding, Open Library",
+      "typo.link.none": "Geen digitale editie gevonden",
       "typo.cta.heading": "Iets gevonden?",
       "typo.cta.text": "Stuur de bron mee met je aanvraag - een boekpagina, een museumnummer, een foto van een vitrine. Hoe scherper het beginpunt, hoe korter het gesprek.",
 
