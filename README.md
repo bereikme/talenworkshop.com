@@ -1,4 +1,4 @@
-# [Forge Name] - Staphorst Historical Forge
+# Talen Workshop - historical forge & bowyer, Staphorst
 
 Static website for a historical blacksmith and bowyer in Staphorst, the Netherlands.
 Plain HTML, CSS and vanilla JavaScript - **no build step, no framework, no server**.
@@ -31,16 +31,17 @@ the chosen language (`localStorage` key `forge-lang`), a functional preference.
 
 Everything below is a deliberately searchable placeholder - grep for it.
 
-### 1. Brand name - `[Forge Name]`
+### 1. Brand name - done
 
-Appears in the header, the footer, and the page titles.
+The name is set to **Talen Workshop** across the header, the footer and every
+page title. The line under the name in the header is a description rather than
+a name, so it is translated: `common.brandSub` in `i18n.js` holds
+*Historical forge & bowyer, Staphorst* and *Historische smederij & boogmakerij,
+Staphorst*. Change the name itself with:
 
 ```bash
-grep -rn "\[Forge Name\]" .
+grep -rln "Talen Workshop" . | xargs sed -i 's/Talen Workshop/New Name/g'
 ```
-
-Replace in all `*.html` files (header `.brand-name`) and in `i18n.js`
-(`common.footer` and every `meta.*.title` key, in both `en` and `nl`).
 
 ### 2. Contact email - `YOUR_EMAIL@example.com`
 

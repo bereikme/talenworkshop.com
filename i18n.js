@@ -28,11 +28,11 @@
     en: {
       /* -- shared ------------------------------------------------------- */
       "common.skip": "Skip to content",
-      "common.brandSub": "Staphorst Historical Forge",
+      "common.brandSub": "Historical forge & bowyer, Staphorst",
       "common.menu": "Menu",
       "common.navLabel": "Main navigation",
       "common.langLabel": "Language",
-      "common.footer": "\u00A9 2026 [Forge Name] - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.",
+      "common.footer": "\u00A9 2026 Talen Workshop - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.",
 
       "nav.home": "Home",
       "nav.products": "Craft & Pricing",
@@ -42,17 +42,17 @@
       "nav.inquire": "Inquire",
 
       /* -- page metadata ------------------------------------------------ */
-      "meta.home.title": "[Forge Name] - Historical Arms, Shields & Longbows | Staphorst",
+      "meta.home.title": "Talen Workshop - Historical Arms, Shields & Longbows | Staphorst",
       "meta.home.desc": "Custom Viking Age and Medieval longbows, shields, spears and swords, forged and tillered by hand in Staphorst, the Netherlands.",
-      "meta.products.title": "Craft & Pricing - [Forge Name]",
+      "meta.products.title": "Craft & Pricing - Talen Workshop",
       "meta.products.desc": "Indicative starting prices and lead times for handmade longbows, shields, spears and swords.",
-      "meta.forge.title": "The Forge - [Forge Name]",
+      "meta.forge.title": "The Forge - Talen Workshop",
       "meta.forge.desc": "The workshop in Staphorst: forging, heat treatment, bow tillering and the historical sources behind each piece.",
-      "meta.care.title": "Care & Warranty - [Forge Name]",
+      "meta.care.title": "Care & Warranty - Talen Workshop",
       "meta.care.desc": "What the warranty covers, how to maintain steel, bows and shields, and how to arrange a repair.",
-      "meta.legal.title": "Legal, Safety & Shipping - [Forge Name]",
+      "meta.legal.title": "Legal, Safety & Shipping - Talen Workshop",
       "meta.legal.desc": "Age verification by UPS at the door, import responsibility, shipping and pickup in Staphorst.",
-      "meta.inquire.title": "Request a Commission - [Forge Name]",
+      "meta.inquire.title": "Request a Commission - Talen Workshop",
       "meta.inquire.desc": "Send the details of your commission: era, dimensions and intended use.",
 
       /* -- home --------------------------------------------------------- */
@@ -239,11 +239,11 @@
     nl: {
       /* -- gedeeld ------------------------------------------------------ */
       "common.skip": "Naar de inhoud",
-      "common.brandSub": "Staphorst Historical Forge",
+      "common.brandSub": "Historische smederij & boogmakerij, Staphorst",
       "common.menu": "Menu",
       "common.navLabel": "Hoofdnavigatie",
       "common.langLabel": "Taal",
-      "common.footer": "\u00A9 2026 [Forge Name] - Staphorst, Nederland. Handgemaakte historische wapens, schilden en langbogen.",
+      "common.footer": "\u00A9 2026 Talen Workshop - Staphorst, Nederland. Handgemaakte historische wapens, schilden en langbogen.",
 
       "nav.home": "Home",
       "nav.products": "Aanbod & prijzen",
@@ -253,17 +253,17 @@
       "nav.inquire": "Aanvraag",
 
       /* -- paginametadata ----------------------------------------------- */
-      "meta.home.title": "[Forge Name] - Historische wapens, schilden & langbogen | Staphorst",
+      "meta.home.title": "Talen Workshop - Historische wapens, schilden & langbogen | Staphorst",
       "meta.home.desc": "Op maat gemaakte langbogen, schilden, speren en zwaarden uit de Vikingtijd tot de Middeleeuwen, met de hand gesmeed en getillerd in Staphorst.",
-      "meta.products.title": "Aanbod & prijzen - [Forge Name]",
+      "meta.products.title": "Aanbod & prijzen - Talen Workshop",
       "meta.products.desc": "Richtprijzen en levertijden voor handgemaakte langbogen, schilden, speren en zwaarden.",
-      "meta.forge.title": "De smederij - [Forge Name]",
+      "meta.forge.title": "De smederij - Talen Workshop",
       "meta.forge.desc": "De werkplaats in Staphorst: smeden, warmtebehandeling, tilleren en de historische bronnen achter elk stuk.",
-      "meta.care.title": "Onderhoud & garantie - [Forge Name]",
+      "meta.care.title": "Onderhoud & garantie - Talen Workshop",
       "meta.care.desc": "Wat de garantie dekt, hoe je staal, bogen en schilden onderhoudt en hoe je een reparatie regelt.",
-      "meta.legal.title": "Juridisch, veiligheid & verzending - [Forge Name]",
+      "meta.legal.title": "Juridisch, veiligheid & verzending - Talen Workshop",
       "meta.legal.desc": "Leeftijdscontrole door UPS aan de deur, importverantwoordelijkheid, verzending en afhalen in Staphorst.",
-      "meta.inquire.title": "Offerte aanvragen - [Forge Name]",
+      "meta.inquire.title": "Offerte aanvragen - Talen Workshop",
       "meta.inquire.desc": "Stuur de details van je opdracht door: periode, afmetingen en beoogd gebruik.",
 
       /* -- home --------------------------------------------------------- */
