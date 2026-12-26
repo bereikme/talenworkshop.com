@@ -566,6 +566,29 @@ hr {
 .media-ph.is-wide { aspect-ratio: 16 / 9; }
 
 /* --------------------------------------------------------------------------
+   Illustrations (swap the <img> for a photograph when one is available)
+   -------------------------------------------------------------------------- */
+
+.media { margin: 0; }
+
+.media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--bg-raised);
+}
+
+.media figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* --------------------------------------------------------------------------
    Forge page sections
    -------------------------------------------------------------------------- */
 

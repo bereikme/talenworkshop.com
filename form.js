@@ -1,5 +1,5 @@
 /* ==========================================================================
-   form.js — commission inquiry form
+   form.js - commission inquiry form
    --------------------------------------------------------------------------
    No third-party form service, no cookies, no tracking.
 
@@ -17,8 +17,8 @@
 
   /* ------------------------- CONFIGURATION ------------------------------ */
 
-  var CONTACT_EMAIL = "YOUR_EMAIL@example.com";  /* where inquiries go       */
-  var POST_ENDPOINT = "";                        /* leave empty for mailto   */
+  var CONTACT_EMAIL = "YOUR_EMAIL@example.com"; /* where inquiries go */
+  var POST_ENDPOINT = ""; /* leave empty for mailto */
 
   /* ---------------------------------------------------------------------- */
 
@@ -92,7 +92,7 @@
 
       var body = buildMessage(form);
       var subject = t("inquire.form.mailsubject", "Commission inquiry") +
-                    " \u2014 " + form.elements.name.value.trim();
+                    " - " + form.elements.name.value.trim();
 
       var href = "mailto:" + encodeURIComponent(CONTACT_EMAIL) +
                  "?subject=" + encodeURIComponent(subject) +

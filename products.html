@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.products.title">Craft &amp; Pricing — [Forge Name]</title>
+<title data-i18n="meta.products.title">Craft &amp; Pricing - [Forge Name]</title>
 <meta name="description" data-i18n-attr="content:meta.products.desc" content="Indicative starting prices and lead times for handmade longbows, shields, spears and swords.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='13' y='5' width='6' height='13' fill='%23B87333'/%3E%3Cpath d='M5 19h22l-5 8H10z' fill='%23B87333'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,7 +54,7 @@
         <p class="lede" data-i18n="products.intro">Everything below is made to order. Dimensions, draw weight, era, and finish are set per commission.</p>
       </div>
 
-      <!-- Waitlist banner — update the text in i18n.js (products.waitlist.text) -->
+      <!-- Waitlist banner - update the text in i18n.js (products.waitlist.text) -->
       <div class="banner">
         <span class="banner-label" data-i18n="products.waitlist.label">Waitlist</span>
         <p data-i18n="products.waitlist.text">Current waitlist indication: 4–6 weeks before new commission slots open.</p>
@@ -67,6 +67,8 @@
         <div>
           <h2 data-i18n="products.bows.title">Longbows</h2>
           <p data-i18n="products.bows.intro">Staves are selected per bow and tillered to the draw length and draw weight you specify.</p>
+          <p data-i18n="products.bows.more">Staves are air-dried ash, elm, or yew, chosen for the era and the draw weight you are after.</p>
+          <p data-i18n="products.bows.more2">Tell us your draw length, the draw weight you want at that length, and what the bow is for.</p>
 
           <div class="meta-row">
             <div class="meta-item">
@@ -95,15 +97,25 @@
           </ul>
         </div>
 
-        <!-- Replace with <img src="images/longbow.jpg" alt="…"> when photos arrive -->
-        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+        <figure class="media">
+          <img src="images/longbow.svg" width="800" height="600" loading="lazy"
+               data-i18n-attr="alt:media.alt.longbow" alt="Line illustration of a longbow with three matched arrows">
+          <figcaption data-i18n="media.caption">Illustration - photographs from the workshop will replace this</figcaption>
+        </figure>
       </article>
 
+
+      <div class="notice" style="margin-top: 2.5rem;">
+        <h3 data-i18n="products.tiller.heading">What tillering means</h3>
+        <p data-i18n="products.tiller.text">Tillering is the slow part of bow making.</p>
+      </div>
       <!-- ===================== SHIELDS ===================== -->
       <article class="product scroll-anchor" id="shields">
         <div>
           <h2 data-i18n="products.shields.title">Shields</h2>
-          <p data-i18n="products.shields.text">Plank-built or laminated wooden cores tailored to your historical era—center-grip round shields for the Viking Age, kite or heater shields for Medieval periods. Finished with rawhide rimming, linen facing, and hand-forged bosses where applicable.</p>
+          <p data-i18n="products.shields.text">Plank-built or laminated wooden cores tailored to your historical era - center-grip round shields for the Viking Age, kite or heater shields for Medieval periods. Finished with rawhide rimming, linen facing, and hand-forged bosses where applicable.</p>
+          <p data-i18n="products.shields.more">Boards are planked from spruce, pine, or linden and tapered from the centre outwards.</p>
+          <p data-i18n="products.shields.more2">Viking round shields are built around a hand-forged iron boss with a single central grip.</p>
 
           <div class="meta-row">
             <div class="meta-item">
@@ -117,7 +129,11 @@
           </div>
         </div>
 
-        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+        <figure class="media">
+          <img src="images/shield.svg" width="800" height="600" loading="lazy"
+               data-i18n-attr="alt:media.alt.shield" alt="Line illustration of a plank-built round shield with a hand-forged boss">
+          <figcaption data-i18n="media.caption">Illustration - photographs from the workshop will replace this</figcaption>
+        </figure>
       </article>
 
       <!-- ===================== SPEARS ===================== -->
@@ -125,6 +141,8 @@
         <div>
           <h2 data-i18n="products.spears.title">Spears</h2>
           <p data-i18n="products.spears.text">Hand-forged socketed spearheads based on archaeological finds. Available blunt for controlled reenactment use or sharp for historical collection. Shafts are supplied locally or by arrangement due to shipping length.</p>
+          <p data-i18n="products.spears.more">Heads are forged on the anvil and drawn out from the socket rather than cut from plate.</p>
+          <p data-i18n="products.spears.more2">Blunt heads get a rolled edge and a rounded point for controlled reenactment combat.</p>
 
           <div class="meta-row">
             <div class="meta-item">
@@ -138,7 +156,11 @@
           </div>
         </div>
 
-        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+        <figure class="media">
+          <img src="images/spear.svg" width="800" height="600" loading="lazy"
+               data-i18n-attr="alt:media.alt.spear" alt="Line illustration of a leaf-shaped socketed spearhead on an ash shaft">
+          <figcaption data-i18n="media.caption">Illustration - photographs from the workshop will replace this</figcaption>
+        </figure>
       </article>
 
       <!-- ===================== SWORDS ===================== -->
@@ -146,6 +168,8 @@
         <div>
           <h2 data-i18n="products.swords.title">Swords</h2>
           <p data-i18n="products.swords.text">Period-accurate single-handed Viking Age swords, arming swords, and late Medieval blades. Focused on distal taper, point of balance, heat treatment, and solid hilt assembly rather than wall-hanger aesthetics.</p>
+          <p data-i18n="products.swords.more">Blades are forged and ground from carbon or spring steel, normalized three times, quenched, and tempered.</p>
+          <p data-i18n="products.swords.more2">Hilts are fitted dry and peened over the pommel: no epoxy, no threaded nuts.</p>
 
           <div class="meta-row">
             <div class="meta-item">
@@ -159,7 +183,11 @@
           </div>
         </div>
 
-        <div class="media-ph" data-i18n="products.photo">[Photo placeholder — coming soon]</div>
+        <figure class="media">
+          <img src="images/sword.svg" width="800" height="600" loading="lazy"
+               data-i18n-attr="alt:media.alt.sword" alt="Line illustration of a single-handed sword with crossguard and pommel">
+          <figcaption data-i18n="media.caption">Illustration - photographs from the workshop will replace this</figcaption>
+        </figure>
       </article>
     </div>
   </section>
@@ -189,7 +217,7 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p data-i18n="common.footer">© 2026 [Forge Name] — Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
+    <p data-i18n="common.footer">© 2026 [Forge Name] - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.</p>
     <ul class="footer-links">
       <li><a href="products.html" data-i18n="nav.products">Craft &amp; Pricing</a></li>
       <li><a href="warranty-care.html" data-i18n="nav.care">Care &amp; Warranty</a></li>

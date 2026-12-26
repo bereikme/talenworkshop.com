@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C48A47"/>
+      <stop offset="1" stop-color="#8A5324"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E6A62"/>
+      <stop offset="0.45" stop-color="#C9C4B8"/>
+      <stop offset="1" stop-color="#6E6A62"/>
+    </linearGradient>
+    <pattern id="hatch" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="18" stroke="#F2EFE9" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="#181816"/>
+  <rect width="800" height="600" fill="url(#hatch)"/>
+
+  <g transform="rotate(14 400 300)">
+    <!-- blade -->
+    <path d="M400 48 L381 130 L384 392 L416 392 L419 130 Z" fill="url(#steel)"/>
+    <!-- fuller -->
+    <rect x="394" y="140" width="12" height="238" rx="5" fill="#111110" fill-opacity="0.35"/>
+    <!-- crossguard -->
+    <path d="M328 392 H472 L464 414 H336 Z" fill="url(#copper)"/>
+    <!-- grip -->
+    <rect x="386" y="414" width="28" height="92" rx="5" fill="#2A2621" stroke="#C48A47" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g stroke="#C48A47" stroke-opacity="0.4" stroke-width="1.2">
+      <line x1="386" y1="432" x2="414" y2="432"/>
+      <line x1="386" y1="450" x2="414" y2="450"/>
+      <line x1="386" y1="468" x2="414" y2="468"/>
+      <line x1="386" y1="486" x2="414" y2="486"/>
+    </g>
+    <!-- brazil-nut pommel -->
+    <path d="M362 506 Q400 474 438 506 L432 528 H368 Z" fill="url(#copper)"/>
+  </g>
+</svg>

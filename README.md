@@ -1,7 +1,7 @@
-# [Forge Name] — Staphorst Historical Forge
+# [Forge Name] - Staphorst Historical Forge
 
 Static website for a historical blacksmith and bowyer in Staphorst, the Netherlands.
-Plain HTML, CSS and vanilla JavaScript — **no build step, no framework, no server**.
+Plain HTML, CSS and vanilla JavaScript - **no build step, no framework, no server**.
 Drop the files on GitHub Pages (or any static host) and it works.
 
 **No cookies, no tracking, no analytics.** The only thing stored in the browser is
@@ -15,22 +15,23 @@ the chosen language (`localStorage` key `forge-lang`), a functional preference.
 | --- | --- |
 | `index.html` | Home: hero, four categories, the five commissioning steps |
 | `products.html` | Craft, indicative prices, lead times, film & fantasy policy |
-| `forge.html` | The workshop — placeholder structure for photos and video |
+| `forge.html` | The workshop - placeholder structure for photos and video |
 | `warranty-care.html` | Warranty, maintenance guidelines, repair service |
 | `legal-safety.html` | 18+ verification, no-refund rule, import law, shipping |
 | `inquire.html` | Commission inquiry form + WhatsApp route |
 | `styles.css` | All styling; design tokens are the custom properties at the top |
 | `i18n.js` | EN/NL dictionary, language switcher, mobile navigation |
 | `form.js` | Inquiry form handling (email, no third party) |
+| `images/*.svg` | Eight drawn illustrations standing in for photographs |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ---
 
 ## What to replace before going live
 
-Everything below is a deliberately searchable placeholder — grep for it.
+Everything below is a deliberately searchable placeholder - grep for it.
 
-### 1. Brand name — `[Forge Name]`
+### 1. Brand name - `[Forge Name]`
 
 Appears in the header, the footer, and the page titles.
 
@@ -41,18 +42,18 @@ grep -rn "\[Forge Name\]" .
 Replace in all `*.html` files (header `.brand-name`) and in `i18n.js`
 (`common.footer` and every `meta.*.title` key, in both `en` and `nl`).
 
-### 2. Contact email — `YOUR_EMAIL@example.com`
+### 2. Contact email - `YOUR_EMAIL@example.com`
 
 ```bash
 grep -rn "YOUR_EMAIL@example.com" .
 ```
 
-- `form.js` → `CONTACT_EMAIL` (**the one that matters** — it also rewrites the
+- `form.js` → `CONTACT_EMAIL` (**the one that matters** - it also rewrites the
   mailto links on the inquiry page at load time)
 - `inquire.html` → the "Prefer plain email?" block
 - `warranty-care.html` → "Send photos by email"
 
-### 3. WhatsApp number — `https://wa.me/31600000000`
+### 3. WhatsApp number - `https://wa.me/31600000000`
 
 ```bash
 grep -rn "wa.me/31600000000" .
@@ -83,23 +84,38 @@ Also in `i18n.js`, both languages:
 
 Changing a price means changing it in `en` **and** in `nl`.
 
-### 6. Photo and video slots
+### 6. Photographs
 
-Every placeholder is a `<div class="media-ph">`. Replace the whole element:
+Every image slot currently holds a drawn SVG illustration, not a photograph.
+They are there so the site does not look unfinished while the camera work is
+still to come, and they are meant to be thrown away. The caption under each one
+says as much, in both languages (`media.caption` in `i18n.js`).
+
+Four on `products.html`: `longbow.svg`, `shield.svg`, `spear.svg`, `sword.svg`
+(4:3). Four on `forge.html`: `workshop.svg`, `forging.svg`, `tillering.svg`,
+`sources.svg` (16:9).
+
+Swapping one for a real photograph means changing the `src`, the dimensions and
+the alt key, and dropping the caption:
 
 ```html
-<!-- before -->
-<div class="media-ph is-wide" data-i18n="forge.photo">[Photo / Video placeholder — coming soon]</div>
+<!-- illustration -->
+<figure class="media">
+  <img src="images/workshop.svg" width="1200" height="675" loading="lazy"
+       data-i18n-attr="alt:media.alt.workshop" alt="Line illustration of the workshop">
+  <figcaption data-i18n="media.caption">Illustration - photographs will replace this</figcaption>
+</figure>
 
-<!-- after -->
-<img src="images/anvil.jpg" alt="The anvil and forge in the Staphorst workshop" loading="lazy">
+<!-- photograph -->
+<figure class="media">
+  <img src="images/workshop.jpg" width="1600" height="900" loading="lazy"
+       alt="The coal forge and anvil in the Staphorst workshop">
+</figure>
 ```
 
-- `products.html` — one slot per product block (4 total)
-- `forge.html` — one slot per section (4 total), wide 16:9 frames
-
-Put image files in an `images/` folder next to the HTML and use relative paths.
-Always write a real `alt` text.
+Write the `alt` text yourself and describe what is actually in the frame; a
+screen reader user gets nothing else. Keep photographs under roughly 300 kB and
+save them at twice the display width, no larger.
 
 ### 7. Domain
 
@@ -155,12 +171,12 @@ All colour, type and spacing values sit at the top of `styles.css` under
 `:root`. Change them there, not in the rules below.
 
 ```css
---bg: #111110;          /* page background       */
---bg-raised: #181816;   /* panels, inputs        */
---ink: #F2EFE9;         /* body text             */
---ink-muted: #A39E93;   /* secondary text        */
---accent: #B87333;      /* forged copper         */
---accent-soft: #C48A47; /* brass, links          */
+--bg:          #111110;   /* page background  */
+--bg-raised:   #181816;   /* panels, inputs   */
+--ink:         #F2EFE9;   /* body text        */
+--ink-muted:   #A39E93;   /* secondary text   */
+--accent:      #B87333;   /* forged copper    */
+--accent-soft: #C48A47;   /* brass, links     */
 ```
 
 Fonts are loaded from Google Fonts. That sends the visitor's IP address to

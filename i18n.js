@@ -1,20 +1,20 @@
 /* ==========================================================================
-   i18n.js — language dictionary + switcher, mobile navigation
+   i18n.js - language dictionary + switcher, mobile navigation
    --------------------------------------------------------------------------
    No dependencies, no cookies, no tracking. The chosen language is kept in
    localStorage under "forge-lang" (a functional preference only).
 
    Markup contract:
-     data-i18n="key"             -> replaces textContent
-     data-i18n-html="key"        -> replaces innerHTML (for <strong> inside copy)
-     data-i18n-attr="attr:key"   -> sets an attribute; several pairs separated
+     data-i18n="key" -> replaces textContent
+     data-i18n-html="key" -> replaces innerHTML (for <strong> inside copy)
+     data-i18n-attr="attr:key" -> sets an attribute; several pairs separated
                                     by ";" e.g. "content:meta.home.desc"
    ========================================================================== */
 
 (function () {
   "use strict";
 
-  var DEFAULT_LANG = "en";          /* English is the default language        */
+  var DEFAULT_LANG = "en"; /* English is the default language */
   var STORAGE_KEY = "forge-lang";
   var SUPPORTED = ["en", "nl"];
 
@@ -32,7 +32,7 @@
       "common.menu": "Menu",
       "common.navLabel": "Main navigation",
       "common.langLabel": "Language",
-      "common.footer": "\u00A9 2026 [Forge Name] \u2014 Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.",
+      "common.footer": "\u00A9 2026 [Forge Name] - Staphorst, The Netherlands. Handcrafted historical arms, shields, and longbows.",
 
       "nav.home": "Home",
       "nav.products": "Craft & Pricing",
@@ -42,21 +42,21 @@
       "nav.inquire": "Inquire",
 
       /* -- page metadata ------------------------------------------------ */
-      "meta.home.title": "[Forge Name] \u2014 Historical Arms, Shields & Longbows | Staphorst",
+      "meta.home.title": "[Forge Name] - Historical Arms, Shields & Longbows | Staphorst",
       "meta.home.desc": "Custom Viking Age and Medieval longbows, shields, spears and swords, forged and tillered by hand in Staphorst, the Netherlands.",
-      "meta.products.title": "Craft & Pricing \u2014 [Forge Name]",
+      "meta.products.title": "Craft & Pricing - [Forge Name]",
       "meta.products.desc": "Indicative starting prices and lead times for handmade longbows, shields, spears and swords.",
-      "meta.forge.title": "The Forge \u2014 [Forge Name]",
+      "meta.forge.title": "The Forge - [Forge Name]",
       "meta.forge.desc": "The workshop in Staphorst: forging, heat treatment, bow tillering and the historical sources behind each piece.",
-      "meta.care.title": "Care & Warranty \u2014 [Forge Name]",
+      "meta.care.title": "Care & Warranty - [Forge Name]",
       "meta.care.desc": "What the warranty covers, how to maintain steel, bows and shields, and how to arrange a repair.",
-      "meta.legal.title": "Legal, Safety & Shipping \u2014 [Forge Name]",
+      "meta.legal.title": "Legal, Safety & Shipping - [Forge Name]",
       "meta.legal.desc": "Age verification by UPS at the door, import responsibility, shipping and pickup in Staphorst.",
-      "meta.inquire.title": "Request a Commission \u2014 [Forge Name]",
+      "meta.inquire.title": "Request a Commission - [Forge Name]",
       "meta.inquire.desc": "Send the details of your commission: era, dimensions and intended use.",
 
       /* -- home --------------------------------------------------------- */
-      "home.hero.eyebrow": "Staphorst, the Netherlands",
+      "home.hero.eyebrow": "Staphorst - Overijssel, the Netherlands",
       "home.hero.title": "Historical Iron & Wood, Built to Endure.",
       "home.hero.sub": "Custom Viking Age and Medieval longbows, shields, spears, and swords. Forged and tillered by hand in Staphorst, Netherlands.",
       "home.cta.primary": "Request a Commission",
@@ -70,7 +70,7 @@
       "home.cat.bows.title": "Longbows",
       "home.cat.bows.text": "Historically inspired profiles, tillered to your draw length and weight.",
       "home.cat.shields.title": "Shields",
-      "home.cat.shields.text": "Constructed for weight, balance, and authenticity\u2014finished with rawhide or linen.",
+      "home.cat.shields.text": "Constructed for weight, balance, and authenticity - finished with rawhide or linen.",
       "home.cat.spears.title": "Spears",
       "home.cat.spears.text": "Socketed historical heads, hand-forged for reenactment, collection, or display.",
       "home.cat.swords.title": "Swords",
@@ -102,7 +102,6 @@
       "products.disclaimer": "All prices listed below are indicative starting prices and subject to a final custom quote.",
       "products.label.price": "Indicative price",
       "products.label.lead": "Lead time",
-      "products.photo": "[Photo placeholder \u2014 coming soon]",
 
       "products.bows.title": "Longbows",
       "products.bows.price": "From \u20AC280",
@@ -118,7 +117,7 @@
       "products.shields.title": "Shields",
       "products.shields.price": "From \u20AC220",
       "products.shields.lead": "6\u201310 weeks",
-      "products.shields.text": "Plank-built or laminated wooden cores tailored to your historical era\u2014center-grip round shields for the Viking Age, kite or heater shields for Medieval periods. Finished with rawhide rimming, linen facing, and hand-forged bosses where applicable.",
+      "products.shields.text": "Plank-built or laminated wooden cores tailored to your historical era - center-grip round shields for the Viking Age, kite or heater shields for Medieval periods. Finished with rawhide rimming, linen facing, and hand-forged bosses where applicable.",
 
       "products.spears.title": "Spears",
       "products.spears.price": "From \u20AC160 (head only or mounted)",
@@ -137,15 +136,14 @@
       "forge.eyebrow": "The workshop",
       "forge.heading": "The Forge",
       "forge.intro": "A record of the workshop in Staphorst is being put together. The sections below are reserved for photography, video, and notes from the bench.",
-      "forge.photo": "[Photo / Video placeholder \u2014 coming soon]",
       "forge.s1.title": "The Workshop (Staphorst)",
-      "forge.s1.text": "Space reserved for an overview of the forge, anvil setup, and working environment.",
+      "forge.s1.text": "Space reserved for an overview of the forge, anvil setup, and working environment. The shop runs on a coal forge, one anvil, a post vice, and a grinding bench - the photographs will show it as it is, not staged.",
       "forge.s2.title": "Forging & Heat Treatment",
-      "forge.s2.text": "Space reserved for step-by-step documentation of shaping steel, normalizing, quenching, and tempering.",
+      "forge.s2.text": "Space reserved for step-by-step documentation of shaping steel, normalizing, quenching, and tempering. In plain words: the steel is hammered to shape while hot, heated and cooled three times to settle its grain, quenched hard in oil, and then warmed again to take the brittleness back out.",
       "forge.s3.title": "Bow Tillering",
-      "forge.s3.text": "Space reserved for stave selection, floor tillering, and final string balance.",
+      "forge.s3.text": "Space reserved for stave selection, floor tillering, and final string balance. Tillering is the slow part: the bow hangs on a wooden frame and is pulled down a few centimetres at a time, with wood scraped away wherever a limb bends too little, until both limbs curve evenly at the draw weight asked for.",
       "forge.s4.title": "Historical Sources",
-      "forge.s4.text": "Space reserved for reference books, museum finds, and period reconstructions.",
+      "forge.s4.text": "Space reserved for reference books, museum finds, and period reconstructions. Most pieces start from a published find - a grave inventory, a museum catalogue number, a drawing with a scale bar - and that reference is named in the quote, so you know what your piece is based on.",
 
       /* -- warranty & care ---------------------------------------------- */
       "care.eyebrow": "Ownership",
@@ -211,6 +209,29 @@
       "inquire.wa.text": "For a quick check, sketch, or validation before submitting a formal inquiry, you can reach us directly on WhatsApp.",
       "inquire.wa.button": "Message on WhatsApp",
       "inquire.mail.heading": "Prefer plain email?",
+      "media.caption": "Illustration - photographs from the workshop will replace this",
+      "media.alt.longbow": "Line illustration of a longbow with three matched arrows",
+      "media.alt.shield": "Line illustration of a plank-built round shield with a hand-forged boss",
+      "media.alt.spear": "Line illustration of a leaf-shaped socketed spearhead on an ash shaft",
+      "media.alt.sword": "Line illustration of a single-handed sword with crossguard and pommel",
+      "media.alt.workshop": "Line illustration of the workshop: anvil on a stump, tool rack and slack tub",
+      "media.alt.forging": "Line illustration of hot steel on the anvil, held in tongs, hammer mid-swing",
+      "media.alt.tillering": "Line illustration of a bow on the tillering tree, string drawn into a notch",
+      "media.alt.sources": "Line illustration of reference books and an open book with a spearhead drawing",
+
+      "products.bows.more": "Staves are air-dried ash, elm, or yew, chosen for the era and the draw weight you are after. The bow is roughed out by eye and then bent in small steps on the tillering tree, so both limbs take an even curve before the bow ever reaches full draw. Nocks of horn or hardwood go on last.",
+      "products.bows.more2": "Tell us your draw length, the draw weight you want at that length, and whether the bow is for target shooting, field use, or display. A bow tillered too heavy cannot be made lighter afterwards without changing its profile, so the weight is set once and set right.",
+      "products.tiller.heading": "What tillering means",
+      "products.tiller.text": "Tillering is the slow part of bow making. The half-finished bow is hung on a wooden frame - the tillering tree - and pulled down a few centimetres at a time. After every pull, wood is scraped away wherever a limb bends too little, until both limbs bend in the same even curve and the bow reaches exactly the draw weight asked for. Rush it and the bow takes a set, or breaks.",
+      "products.shields.more": "Boards are planked from spruce, pine, or linden and tapered from the centre outwards, which is how a shield of full historical diameter stays light enough to carry through a day of fighting. The face is covered with linen laid in hide glue; the rim is rawhide, stitched wet so it shrinks tight as it dries.",
+      "products.shields.more2": "Viking round shields are built around a hand-forged iron boss with a single central grip; kite and heater shields are strapped to the forearm instead. Tell us which group or event standard you fight under and the build is set to those rules - edge thickness and rim material are usually where the differences sit.",
+      "products.spears.more": "Heads are forged on the anvil and drawn out from the socket rather than cut from plate, so the socket wall is forged round instead of rolled shut. Each head is normalized, hardened, and then tempered back to a working temper that will bend before it snaps.",
+      "products.spears.more2": "Blunt heads get a rolled edge and a rounded point for controlled reenactment combat. Sharp heads are finished for collection or display and are not safe to fight with. Ash shafts are supplied on pickup or by arrangement: a mounted spear is longer than ordinary parcel services will carry.",
+      "products.swords.more": "Blades are forged and ground from carbon or spring steel, normalized three times, quenched, and tempered. The distal taper - the blade growing thinner towards the point - is cut in before the final grind. That taper is what brings the balance point back towards the hand and makes a sword feel alive rather than dead in the grip.",
+      "products.swords.more2": "Hilts are fitted dry and peened over the pommel: no epoxy, no threaded nuts, so the sword can be taken apart and re-hilted years later. Say whether the sword is for display, cutting practice, or blunt reenactment combat - the edge geometry and the tempering differ for each.",
+
+      "forge.location.heading": "Where Staphorst is",
+      "forge.location.text": "Staphorst is a village in the province of Overijssel, in the east of the Netherlands, between Zwolle and Meppel. By car it is roughly an hour and a half from Amsterdam, a little over an hour from the German border at Enschede, and twenty minutes from Zwolle station. Pickup is by appointment; everything else goes by insured UPS.",
       "inquire.mail.text": "Write directly and attach your drawings or reference photos."
     },
 
@@ -222,7 +243,7 @@
       "common.menu": "Menu",
       "common.navLabel": "Hoofdnavigatie",
       "common.langLabel": "Taal",
-      "common.footer": "\u00A9 2026 [Forge Name] \u2014 Staphorst, Nederland. Handgemaakte historische wapens, schilden en langbogen.",
+      "common.footer": "\u00A9 2026 [Forge Name] - Staphorst, Nederland. Handgemaakte historische wapens, schilden en langbogen.",
 
       "nav.home": "Home",
       "nav.products": "Aanbod & prijzen",
@@ -232,21 +253,21 @@
       "nav.inquire": "Aanvraag",
 
       /* -- paginametadata ----------------------------------------------- */
-      "meta.home.title": "[Forge Name] \u2014 Historische wapens, schilden & langbogen | Staphorst",
+      "meta.home.title": "[Forge Name] - Historische wapens, schilden & langbogen | Staphorst",
       "meta.home.desc": "Op maat gemaakte langbogen, schilden, speren en zwaarden uit de Vikingtijd tot de Middeleeuwen, met de hand gesmeed en getillerd in Staphorst.",
-      "meta.products.title": "Aanbod & prijzen \u2014 [Forge Name]",
+      "meta.products.title": "Aanbod & prijzen - [Forge Name]",
       "meta.products.desc": "Richtprijzen en levertijden voor handgemaakte langbogen, schilden, speren en zwaarden.",
-      "meta.forge.title": "De smederij \u2014 [Forge Name]",
+      "meta.forge.title": "De smederij - [Forge Name]",
       "meta.forge.desc": "De werkplaats in Staphorst: smeden, warmtebehandeling, tilleren en de historische bronnen achter elk stuk.",
-      "meta.care.title": "Onderhoud & garantie \u2014 [Forge Name]",
+      "meta.care.title": "Onderhoud & garantie - [Forge Name]",
       "meta.care.desc": "Wat de garantie dekt, hoe je staal, bogen en schilden onderhoudt en hoe je een reparatie regelt.",
-      "meta.legal.title": "Juridisch, veiligheid & verzending \u2014 [Forge Name]",
+      "meta.legal.title": "Juridisch, veiligheid & verzending - [Forge Name]",
       "meta.legal.desc": "Leeftijdscontrole door UPS aan de deur, importverantwoordelijkheid, verzending en afhalen in Staphorst.",
-      "meta.inquire.title": "Offerte aanvragen \u2014 [Forge Name]",
+      "meta.inquire.title": "Offerte aanvragen - [Forge Name]",
       "meta.inquire.desc": "Stuur de details van je opdracht door: periode, afmetingen en beoogd gebruik.",
 
       /* -- home --------------------------------------------------------- */
-      "home.hero.eyebrow": "Staphorst, Nederland",
+      "home.hero.eyebrow": "Staphorst - Overijssel, Nederland",
       "home.hero.title": "Historisch ijzer & hout, gebouwd om te blijven.",
       "home.hero.sub": "Op maat gemaakte langbogen, schilden, speren en zwaarden uit de Vikingtijd tot de Middeleeuwen. Met de hand gesmeed en getillerd in Staphorst.",
       "home.cta.primary": "Vraag een offerte aan",
@@ -260,7 +281,7 @@
       "home.cat.bows.title": "Langbogen",
       "home.cat.bows.text": "Historisch ge\u00EFnspireerde profielen, getillerd op jouw treklengte en trekgewicht.",
       "home.cat.shields.title": "Schilden",
-      "home.cat.shields.text": "Gebouwd voor gewicht, balans en authenticiteit\u2014afgewerkt met perkament of linnen.",
+      "home.cat.shields.text": "Gebouwd voor gewicht, balans en authenticiteit - afgewerkt met perkament of linnen.",
       "home.cat.spears.title": "Speren",
       "home.cat.spears.text": "Handgesmede historisch gevormde speerpunten voor reenactment, collectie of display.",
       "home.cat.swords.title": "Zwaarden",
@@ -292,7 +313,6 @@
       "products.disclaimer": "Alle onderstaande prijzen zijn richtprijzen (\u201Cvanaf\u201D) en onder voorbehoud van een definitieve offerte.",
       "products.label.price": "Richtprijs",
       "products.label.lead": "Levertijd",
-      "products.photo": "[Fotoplaatshouder \u2014 binnenkort]",
 
       "products.bows.title": "Langbogen",
       "products.bows.price": "Vanaf \u20AC280",
@@ -308,7 +328,7 @@
       "products.shields.title": "Schilden",
       "products.shields.price": "Vanaf \u20AC220",
       "products.shields.lead": "6\u201310 weken",
-      "products.shields.text": "Houten kernen van planken of laminaat, afgestemd op jouw historische periode\u2014ronde schilden met centrale greep voor de Vikingtijd, kite- of heaterschilden voor de middeleeuwen. Afgewerkt met een perkamenten rand, linnen bespanning en waar van toepassing een handgesmede schildknop.",
+      "products.shields.text": "Houten kernen van planken of laminaat, afgestemd op jouw historische periode - ronde schilden met centrale greep voor de Vikingtijd, kite- of heaterschilden voor de middeleeuwen. Afgewerkt met een perkamenten rand, linnen bespanning en waar van toepassing een handgesmede schildknop.",
 
       "products.spears.title": "Speren",
       "products.spears.price": "Vanaf \u20AC160 (alleen punt of gemonteerd)",
@@ -318,7 +338,7 @@
       "products.swords.title": "Zwaarden",
       "products.swords.price": "Vanaf \u20AC650",
       "products.swords.lead": "12\u201320 weken",
-      "products.swords.text": "Periodegetrouwe eenhandige zwaarden uit de Vikingtijd, arming swords en laatmiddeleeuwse klingen. De nadruk ligt op distale taps, balanspunt, warmtebehandeling en een degelijk samengesteld gevest\u2014geen muurdecoratie.",
+      "products.swords.text": "Periodegetrouwe eenhandige zwaarden uit de Vikingtijd, arming swords en laatmiddeleeuwse klingen. De nadruk ligt op distale taps, balanspunt, warmtebehandeling en een degelijk samengesteld gevest - geen muurdecoratie.",
 
       "products.film.heading": "Film- en fantasy-verzoeken",
       "products.film.text": "Verzoeken ge\u00EFnspireerd op film, series of fantasy zijn soms mogelijk, mits de constructie historisch geloofwaardig en technisch deugdelijk blijft. Onrealistische of zuiver fictieve constructies worden afgewezen.",
@@ -327,15 +347,14 @@
       "forge.eyebrow": "De werkplaats",
       "forge.heading": "De smederij",
       "forge.intro": "Er wordt een beeldverslag van de werkplaats in Staphorst samengesteld. De secties hieronder zijn gereserveerd voor foto\u2019s, video en aantekeningen uit de werkplaats.",
-      "forge.photo": "[Foto-/videoplaatshouder \u2014 binnenkort]",
       "forge.s1.title": "De werkplaats (Staphorst)",
-      "forge.s1.text": "Ruimte gereserveerd voor een overzicht van de smederij, de aambeeldopstelling en de werkomgeving.",
+      "forge.s1.text": "Ruimte gereserveerd voor een overzicht van de smederij, de aambeeldopstelling en de werkomgeving. De werkplaats draait op een kolenvuur, \u00E9\u00E9n aambeeld, een staande bankschroef en een slijpbank - de foto\u2019s laten het zien zoals het is, niet in sc\u00E8ne gezet.",
       "forge.s2.title": "Smeden & warmtebehandeling",
-      "forge.s2.text": "Ruimte gereserveerd voor documentatie stap voor stap: staal vormen, normaliseren, harden en ontlaten.",
+      "forge.s2.text": "Ruimte gereserveerd voor documentatie stap voor stap: staal vormen, normaliseren, harden en ontlaten. In gewone woorden: het staal wordt heet in vorm gehamerd, drie keer verhit en afgekoeld om de korrel te laten rusten, in olie hard afgeschrikt en daarna opnieuw verwarmd om de brosheid eruit te halen.",
       "forge.s3.title": "Bogen tilleren",
-      "forge.s3.text": "Ruimte gereserveerd voor stafselectie, het voortilleren en de uiteindelijke balans met pees.",
+      "forge.s3.text": "Ruimte gereserveerd voor stafselectie, het voortilleren en de uiteindelijke balans met pees. Tilleren is het trage deel: de boog hangt in een houten frame en wordt telkens een paar centimeter verder uitgetrokken, waarbij hout wordt weggeschraapt op elke plek waar een blad te weinig buigt, tot beide bladen gelijkmatig krommen op het gevraagde trekgewicht.",
       "forge.s4.title": "Historische bronnen",
-      "forge.s4.text": "Ruimte gereserveerd voor naslagwerken, museumvondsten en periodereconstructies.",
+      "forge.s4.text": "Ruimte gereserveerd voor naslagwerken, museumvondsten en periodereconstructies. De meeste stukken beginnen bij een gepubliceerde vondst - een grafinventaris, een museumnummer, een tekening met schaalbalk - en die bron wordt in de offerte genoemd, zodat je weet waarop jouw stuk is gebaseerd.",
 
       /* -- onderhoud & garantie ----------------------------------------- */
       "care.eyebrow": "Eigendom",
@@ -401,6 +420,29 @@
       "inquire.wa.text": "Voor een snelle check, schets of validatie voordat je een aanvraag instuurt, kun je direct contact opnemen via WhatsApp.",
       "inquire.wa.button": "Stuur een WhatsApp",
       "inquire.mail.heading": "Liever gewoon e-mail?",
+      "media.caption": "Illustratie - foto\u2019s uit de werkplaats komen hiervoor in de plaats",
+      "media.alt.longbow": "Lijnillustratie van een langboog met drie bijpassende pijlen",
+      "media.alt.shield": "Lijnillustratie van een rond schild van planken met handgesmede schildknop",
+      "media.alt.spear": "Lijnillustratie van een bladvormige speerpunt met koker op een essen schacht",
+      "media.alt.sword": "Lijnillustratie van een eenhandig zwaard met pareerstang en pommel",
+      "media.alt.workshop": "Lijnillustratie van de werkplaats: aambeeld op een blok, gereedschapsrek en koelvat",
+      "media.alt.forging": "Lijnillustratie van heet staal op het aambeeld, vastgehouden met een tang, hamer in beweging",
+      "media.alt.tillering": "Lijnillustratie van een boog op de tillerbank, pees in een inkeping getrokken",
+      "media.alt.sources": "Lijnillustratie van naslagwerken en een opengeslagen boek met een tekening van een speerpunt",
+
+      "products.bows.more": "De stafhouten zijn luchtgedroogd essen-, iepen- of taxushout, gekozen op de periode en het trekgewicht dat je wilt. De boog wordt op het oog voorgevormd en daarna stap voor stap op de tillerbank gebogen, zodat beide bladen een gelijkmatige kromming aannemen voordat de boog ooit volledig wordt uitgetrokken. De nokken van hoorn of hardhout gaan er als laatste op.",
+      "products.bows.more2": "Geef je treklengte door, het trekgewicht dat je op die lengte wilt, en of de boog bedoeld is voor doelschieten, veldgebruik of display. Een boog die te zwaar is getillerd, kan achteraf niet lichter worden gemaakt zonder het profiel aan te tasten; het gewicht wordt dus in \u00E9\u00E9n keer goed gezet.",
+      "products.tiller.heading": "Wat tilleren betekent",
+      "products.tiller.text": "Tilleren is het trage deel van het bogen maken. De halfafgewerkte boog wordt in een houten frame gehangen - de tillerbank - en telkens een paar centimeter verder uitgetrokken. Na elke trek wordt er hout weggeschraapt op de plekken waar een blad te weinig buigt, net zolang tot beide bladen dezelfde gelijkmatige kromming maken en de boog precies op het gevraagde trekgewicht uitkomt. Ga je te snel, dan zet de boog zich of breekt hij.",
+      "products.shields.more": "De schildborden worden geplankt uit vuren-, grenen- of lindehout en van het midden naar de rand toe dunner gemaakt. Zo blijft een schild met een volledige historische diameter licht genoeg om een dag vechten vol te houden. Het front wordt bespannen met linnen in huidlijm; de rand is perkament, nat genaaid zodat het bij het drogen strak krimpt.",
+      "products.shields.more2": "Ronde Vikingschilden worden opgebouwd rond een handgesmede ijzeren schildknop met \u00E9\u00E9n centrale greep; kite- en heaterschilden worden juist aan de onderarm gegespt. Geef door onder welke groeps- of evenementsregels je vecht, dan wordt de bouw daarop afgestemd - meestal zit het verschil in de randdikte en het randmateriaal.",
+      "products.spears.more": "De punten worden op het aambeeld gesmeed en vanuit de koker uitgerekt in plaats van uit plaatstaal gesneden; de kokerwand wordt dus rondgesmeed en niet dichtgerold. Elke punt wordt genormaliseerd, gehard en daarna ontlaten tot een gebruikstoestand die liever buigt dan breekt.",
+      "products.spears.more2": "Botte punten krijgen een omgezette snede en een afgeronde punt voor gecontroleerd reenactmentgevecht. Scherpe punten worden afgewerkt voor collectie of display en zijn niet veilig om mee te vechten. Essen schachten worden bij afhalen meegegeven of in overleg geleverd: een gemonteerde speer is langer dan gewone pakketdiensten vervoeren.",
+      "products.swords.more": "Klingen worden gesmeed en geslepen uit koolstof- of verenstaal, drie keer genormaliseerd, gehard en ontlaten. De distale taps - de kling die naar de punt toe dunner wordt - wordt v\u00F3\u00F3r het eindslijpen aangebracht. Juist die taps haalt het balanspunt terug naar de hand en zorgt dat een zwaard levend aanvoelt in plaats van dood in de greep.",
+      "products.swords.more2": "Gevesten worden droog gepast en over de pommel geklonken: geen epoxy, geen schroefdraad, zodat het zwaard jaren later uit elkaar kan en opnieuw gemonteerd kan worden. Geef door of het zwaard bedoeld is voor display, snijoefening of bot reenactmentgevecht - de snedegeometrie en de warmtebehandeling verschillen per doel.",
+
+      "forge.location.heading": "Waar Staphorst ligt",
+      "forge.location.text": "Staphorst is een dorp in Overijssel, in het oosten van Nederland, tussen Zwolle en Meppel. Met de auto is het ongeveer anderhalf uur vanaf Amsterdam, iets meer dan een uur vanaf de Duitse grens bij Enschede en twintig minuten vanaf station Zwolle. Afhalen gaat op afspraak; al het andere gaat met verzekerd UPS-transport.",
       "inquire.mail.text": "Schrijf direct en voeg je tekeningen of referentiefoto\u2019s toe."
     }
   };
