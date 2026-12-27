@@ -236,6 +236,10 @@
       "meta.typology.title": "Typologies & references - Talen Workshop",
       "meta.typology.desc": "The typologies, literature and museum collections behind the pieces made in Staphorst.",
 
+      "meta.notfound.title": "Page not found - Talen Workshop",
+      "notfound.code": "404",
+      "notfound.heading": "That page is not here",
+      "notfound.text": "The link is wrong, or the page moved. The four below cover everything on this site.",
       "typo.eyebrow": "Reference",
       "typo.heading": "Typologies & references",
       "typo.intro": "Not sure yet what to ask for? Work backwards from the finds. This page is the shelf behind the bench: the shapes, the books, and the collections most commissions start from.",
@@ -503,6 +507,10 @@
       "meta.typology.title": "Typologie\u00EBn & bronnen - Talen Workshop",
       "meta.typology.desc": "De typologie\u00EBn, literatuur en museumcollecties achter de stukken die in Staphorst gemaakt worden.",
 
+      "meta.notfound.title": "Pagina niet gevonden - Talen Workshop",
+      "notfound.code": "404",
+      "notfound.heading": "Die pagina staat hier niet",
+      "notfound.text": "De link klopt niet, of de pagina is verplaatst. De vier hieronder dekken alles op deze site.",
       "typo.eyebrow": "Naslag",
       "typo.heading": "Typologie\u00EBn & bronnen",
       "typo.intro": "Nog geen idee wat je precies wilt vragen? Werk terug vanaf de vondsten. Deze pagina is de boekenplank achter de werkbank: de vormen, de boeken en de collecties waar de meeste opdrachten bij beginnen.",

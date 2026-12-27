@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C48A47"/>
+      <stop offset="1" stop-color="#8A5324"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#B87333" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#B87333" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hatch" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="18" stroke="#F2EFE9" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#111110"/>
+  <rect width="1200" height="630" fill="url(#hatch)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- anvil mark -->
+  <g transform="translate(96,214)">
+    <path d="M40 0 H236 V18 H40 Z" fill="url(#copper)"/>
+    <path d="M40 1 L6 12 L40 24 Z" fill="url(#copper)"/>
+    <path d="M66 18 L86 66 H166 L186 18 Z" fill="#8A5324"/>
+    <path d="M56 66 H196 V88 H56 Z" fill="url(#copper)"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="96" y="400" font-family="DejaVu Serif, serif" font-size="78" fill="#F2EFE9" letter-spacing="1">Talen Workshop</text>
+  <text x="99" y="446" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#A39E93" letter-spacing="6">HISTORICAL FORGE &amp; BOWYER, STAPHORST</text>
+  <text x="99" y="506" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#C48A47">Longbows, shields, spears and swords, made to order.</text>
+
+  <!-- rule -->
+  <line x1="96" y1="548" x2="1104" y2="548" stroke="#F2EFE9" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="96" y="586" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#6F6A62" letter-spacing="3">TALENWORKSHOP.COM</text>
+
+  <!-- drawn sword, right -->
+  <g transform="translate(1032,66) rotate(15 0 0) scale(0.9)">
+    <path d="M0 0 L-17 70 L-15 330 L15 330 L17 70 Z" fill="#9A958B"/>
+    <rect x="-6" y="80" width="12" height="236" rx="5" fill="#111110" fill-opacity="0.35"/>
+    <path d="M-72 330 H72 L64 352 H-64 Z" fill="url(#copper)"/>
+    <rect x="-16" y="352" width="32" height="80" rx="5" fill="#3C352C" stroke="#C48A47" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M-40 432 Q0 400 40 432 L34 452 H-34 Z" fill="url(#copper)"/>
+  </g>
+</svg>

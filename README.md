@@ -23,7 +23,10 @@ the chosen language (`localStorage` key `forge-lang`), a functional preference.
 | `styles.css` | All styling; design tokens are the custom properties at the top |
 | `i18n.js` | EN/NL dictionary, language switcher, mobile navigation |
 | `form.js` | Inquiry form handling (email, no third party) |
-| `images/*.svg` | Eight drawn illustrations standing in for photographs |
+| `404.html` | Not-found page, in house style, linked with root-absolute paths |
+| `images/*.svg` | Drawn illustrations standing in for photographs |
+| `images/share.png` | Link preview image, 1200x630, rendered from `share.svg` |
+| `sitemap.xml`, `robots.txt` | For search engines |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ---
@@ -144,6 +147,36 @@ list is exactly what a customer who owns the book will notice.
 `CNAME` currently contains the domain this repository was set up with. Change it
 to the forge's domain, then point the DNS at GitHub Pages and enable
 *Settings → Pages → Custom domain* with *Enforce HTTPS*.
+
+---
+
+## Link previews, sitemap and 404
+
+Every page carries Open Graph and Twitter card tags, so pasting a link into
+WhatsApp, Signal or Slack shows the title, a description and `images/share.png`
+instead of a bare URL. Two things to know about them.
+
+They are **English only**. Scrapers do not run JavaScript, so they never see the
+Dutch side of `i18n.js`; the preview stays English whichever language the
+visitor would have landed in.
+
+They point at **https**. Until the GitHub Pages certificate is issued, scrapers
+cannot fetch the image and the preview will stay blank. This fixes itself the
+moment HTTPS works - nothing to change here.
+
+To redraw the preview image after editing `images/share.svg`:
+
+```bash
+rsvg-convert -w 1200 -h 630 -o images/share.png images/share.svg
+```
+
+Keep it at 1200x630. Anything much smaller and WhatsApp falls back to a
+thumbnail beside the text rather than a banner above it.
+
+`sitemap.xml` lists all seven pages with a `lastmod` date. Update that date when
+a page changes materially; it is a hint to crawlers, not a rule. `404.html` is
+served by GitHub Pages for any missing path at any depth, which is why its links
+and assets start with `/` instead of being relative.
 
 ---
 
